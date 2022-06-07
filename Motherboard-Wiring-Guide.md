@@ -1,46 +1,19 @@
 # BigTreeTech
 
-## SKR 3.0 EZ / SKR 3.0
-
-### Heaters
-
-Hotend heater: `PB3` (HE0)
-
-Bed heater: `PD7` (BED)
-
-### Thermistors
-
-Hotend thermistor: `PA2` (TH0)
-
-Bed thermistor: `PA1` (TB)
-
-Probe thermistor (PINDA V2 only): `PA3` (TH1)
-
-### Fans
-
-Hotend cooling fan: `PB6` (FAN1)
-
-Part cooling fan: `PB7` (FAN0)
-
-### Misc.
-
-Probe (PINDA/SuperPINDA): `PC13`
-
-BLTouch: `PE5` (SERVOS) + `PC13` (Probe)
-
-Filament runout: `PC2` (E0DET)
-
-NeoPixels: `PE6` (RGB)
-
-## SKR 2.0 Rev. B
-
-## SKR 1.4 
-
-## SKR 1.4 Turbo 
-
-## BTT002 1.0
-
-## SKR Mini E3 V3
+|                                  | SKR 3.0 (All Versions)                         | SKR V2.0 (All Versions)                                                                           | SKR 1.4 (All Versions)                                                                                                       | BTT002                                                                                            | SKR Mini E3 V3                                                                                                                                                           |
+|----------------------------------|------------------------------------------------|---------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Hotend Heater                    | `PB3` (HE0)                                    | `PB3` (HE0)                                                                                       | `2.7` (HE0)                                                                                                                  | `PE6` (HE)                                                                                        | `PC8` (E0)                                                                                                                                                               |
+| Bed Heater                       | `PD7` (BED)                                    | `PD7` (BED)                                                                                       | `2.5` (BED)                                                                                                                  | `PE5` (BED OUT)                                                                                   | `PC9` (HB)                                                                                                                                                               |
+| Hotend Thermistor                | `PA2` (TH0)                                    | `PA2` (TH0)                                                                                       | `0.24` (TH0)                                                                                                                 | `PA2` (TH0)                                                                                       | `PA0` (TH0)                                                                                                                                                              |
+| Bed Thermistor                   | `PA1` (TB)                                     | `PA1` (TB)                                                                                        | `0.25` (TB)                                                                                                                  | `PA1` (0.25)                                                                                      | `PC4` (THB)                                                                                                                                                              |
+| Probe Thermistor (PINDA V2 only) | `PA3` (TH1)                                    | `PA3` (TH1)                                                                                       | `0.23` (TH1)                                                                                                                 | `PC3` (Shared with Z-STOP)                                                                        | N/A                                                                                                                                                                      |
+| Hotend Cooling Fan               | `PB6` (FAN1)                                   | `PB6` (FAN1)                                                                                      | `2.4` (HE1)                                                                                                                  | `PB9` (FAN0)                                                                                      | `PC7` (FAN1)                                                                                                                                                             |
+| Part Cooling Fan                 | `PB7` (FAN0)                                   | `PB7` (FAN0)                                                                                      | `2.3` (FAN0)                                                                                                                 | `PB8` (FAN1)                                                                                      | `PC6` (FAN0)                                                                                                                                                             |
+| Probe (PINDA/SuperPINDA)         | `PC13` (Probe)                                 | `PE4` (Probe)                                                                                     | `0.10` (Probe)                                                                                                               | `PD1` (Z-STOP)                                                                                    | `PC14` (Shared with Z-Probe)                                                                                                                                             |
+| BLTouch                          | `PE5` + `PC13` (SERVOS + Probe)                | `PE5` + `PE4` (SERVOS + Probe)                                                                    | `2.0` + `0.10` (SERVOS + Probe)                                                                                              | N/A                                                                                               | `PA1` + `PC14` (Shared with Z-Probe)                                                                                                                                     |
+| Filament Runout                  | `PC2` (E0DET)                                  | `PC2` (E0DET)                                                                                     | `1.26` (E0DET)                                                                                                               | `PA15` (Shared with EXP3)                                                                         | `PC15` (E0-STOP)                                                                                                                                                         |
+| NeoPixels / RGB                  | `PE6` (RGB)                                    | `PE6` (RGB)                                                                                       | `1.24` (NeoPixel)                                                                                                            | `PB3` + `PB4` + `PB5` (RGB)                                                                       | `PA8` (Neo-PWR1)                                                                                                                                                         |
+| Pins Diagram                     | [SKR V3](https://github.com/bigtreetech/SKR-3) | [SKR V2](https://github.com/bigtreetech/SKR-2/blob/master/Hardware/BIGTREETECH%20SKR%202-Pin.pdf) | [SKR 1.4](https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master/BTT%20SKR%20V1.4/Hardware/BTT%20SKR%20V1.4PIN.pdf) | [BTT002](https://github.com/bigtreetech/BTT002-V1.0/blob/master/Hardware/BTT002%20V1.0%20PIN.pdf) | [SKR Mini E3 V3](https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/master/hardware/BTT%20SKR%20MINI%20E3%20V3.0/Hardware/BTT%20E3%20SKR%20MINI%20V3.0_PIN.pdf) |
 
 # Makerbase / MKS
 
