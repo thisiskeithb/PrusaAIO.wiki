@@ -1,4 +1,4 @@
-To make wiring easy, I recommend picking up an [SKR Extension Cable kit](https://www.printedsolid.com/products/skr-extend-cable-kit) which converts Prusa's wiring to JST connectors.
+To make wiring easy, I recommend picking up an [SKR Extension Cable Kit](https://www.printedsolid.com/products/skr-extend-cable-kit) which converts Prusa's wiring to JST connectors.
 
 # BigTreeTech
 
