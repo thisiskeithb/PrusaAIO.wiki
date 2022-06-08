@@ -6,7 +6,7 @@
 | [Prusa Bear - LCD cover (remix)](https://www.printables.com/model/140271-prusa-bear-lcd-cover-remix)                     | Jester80         |
 
 
-# BigTreeTech Dual Mode TFT (TFT35)
+# BigTreeTech Dual Mode TFT (TFT35 V3.0)
 
 | 3D Model                                                                                                                | Designer         |
 |-------------------------------------------------------------------------------------------------------------------------|------------------|
