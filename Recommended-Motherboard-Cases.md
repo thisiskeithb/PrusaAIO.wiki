@@ -1,6 +1,6 @@
 # BigTreeTech
 
-|                         | Model                                                               | Designer    |
+|                         | 3D Model                                                            | Designer    |
 |-------------------------|---------------------------------------------------------------------|-------------|
 | SKR 3.0 (All Versions)  | [Universal SKR V3.0 Box](https://www.thingiverse.com/thing:5404113) | Juan Puchol |
 | SKR V2.0 (All Versions) | [Universal SKR V2.0 Box](https://www.thingiverse.com/thing:4178177) | Juan Puchol |
@@ -10,8 +10,8 @@
 
 # Makerbase / MKS
 
-|                             | Model | Designer |
-| --------------------------- | ----- | -------- |
-| Robin Nano V3               | TBD   | TBD      |
-| SGEN\_L V2                  | TBD   | TBD      |
-| Robin E3/E3D (All Versions) | TBD   | TBD      |
+|                             | 3D Model | Designer |
+| --------------------------- | -------- | -------- |
+| Robin Nano V3               | TBD      | TBD      |
+| SGEN\_L V2                  | TBD      | TBD      |
+| Robin E3/E3D (All Versions) | TBD      | TBD      |
