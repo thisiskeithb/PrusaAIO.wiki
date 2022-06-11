@@ -1,4 +1,4 @@
-# Stock / OLED RepRapDiscount Smart Controller
+## Stock / OLED RepRapDiscount Smart Controller
 
 | 3D Model                                                                                                                 | Designer         |
 |--------------------------------------------------------------------------------------------------------------------------|------------------|
@@ -6,7 +6,7 @@
 | [Prusa Bear - LCD cover (remix)](https://www.printables.com/model/140271-prusa-bear-lcd-cover-remix)                     | Jester80         |
 
 
-# BigTreeTech Dual Mode TFT (TFT35 V3.0)
+## BigTreeTech Dual Mode TFT (TFT35 V3.0)
 
 | 3D Model                                                                                                                | Designer         |
 |-------------------------------------------------------------------------------------------------------------------------|------------------|
@@ -14,7 +14,7 @@
 | [BTT TFT35 V3.0 LCD cover for MK3/S Bear](https://www.printables.com/model/22318-btt-tft35-v30-lcd-cover-for-mk3s-bear) | Stonecold        |
 
 
-# Mini 12864 with NeoPixel RGB  
+## Mini 12864 with NeoPixel RGB  
 
 | 3D Model                                                                                                                                         | Designer         |
 |--------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
