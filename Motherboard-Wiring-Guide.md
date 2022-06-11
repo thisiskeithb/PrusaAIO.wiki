@@ -1,6 +1,6 @@
 To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://www.printedsolid.com/products/skr-extend-cable-kit) which converts Prusa's wiring to JST connectors (not needed for BTT002).
 
-# Table of Contents
+## Table of Contents
 
 - [BigTreeTech](#bigtreetech)
   * [SKR V3.0 (All Versions)](#skr-v30-all-versions)
@@ -13,9 +13,9 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
   * [SGEN_L V2.0](#sgen_l-v20)
   * [Robin E3/E3D (All Versions)](#robin-e3e3d-all-versions)
 
-# BigTreeTech
+## BigTreeTech
 
-## SKR V3.0 (All Versions)
+### SKR V3.0 (All Versions)
 
 |                       | Pin #                                                                                                                                                                                                                                                 |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -40,7 +40,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: PINDA +5V source can be any available/unused +5V pin*
 
-## SKR V2.0 (All Versions)
+### SKR V2.0 (All Versions)
 
 |                       | Pin #                                                                                               |
 |-----------------------|-----------------------------------------------------------------------------------------------------|
@@ -65,7 +65,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: PINDA +5V source can be any available/unused +5V pin*
 
-## SKR V1.4 (All Versions)
+### SKR V1.4 (All Versions)
 
 |                       | Pin #                                                                                                                         |
 |-----------------------|-------------------------------------------------------------------------------------------------------------------------------|
@@ -90,7 +90,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: PINDA +5V source can be any available/unused +5V pin*
 
-## BTT002
+### BTT002
 
 |                       | Pin #                                                                                             |
 |-----------------------|---------------------------------------------------------------------------------------------------|
@@ -115,7 +115,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: PINDA +5V source can be any available/unused +5V pin*
 
-## SKR Mini E3 V3.0
+### SKR Mini E3 V3.0
 
 |                       | Pin #                                                                                                                                                                      |
 |-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -140,9 +140,9 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: PINDA +5V source can be any available/unused +5V pin*
 
-# Makerbase / MKS
+## Makerbase / MKS
 
-## Robin Nano V3.0
+### Robin Nano V3.0
 
 |                       | Pin #                                                                                                                                                            |
 |-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -167,7 +167,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: PINDA +5V source can be any available/unused +5V pin*
 
-## SGEN_L V2.0
+### SGEN_L V2.0
 
 |                       | Pin #                                                                                                                                        |
 |-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
@@ -192,7 +192,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: PINDA +5V source can be any available/unused +5V pin*
 
-## Robin E3/E3D (All Versions)
+### Robin E3/E3D (All Versions)
 
 |                       | Pin #                                                                                                                                                                                                                                                                                                          |
 |-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
