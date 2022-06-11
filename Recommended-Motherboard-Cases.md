@@ -1,4 +1,4 @@
-# BigTreeTech
+## BigTreeTech
 
 |                         | 3D Model                                                            | Designer    |
 |-------------------------|---------------------------------------------------------------------|-------------|
@@ -8,7 +8,7 @@
 | BTT002                  | [Universal BTT002 Box](https://www.thingiverse.com/thing:4231370)   | Juan Puchol |
 | SKR Mini E3 V3          | TBD                                                                 | TBD         |
 
-# Makerbase / MKS
+## Makerbase / MKS
 
 |                             | 3D Model | Designer |
 | --------------------------- | -------- | -------- |
