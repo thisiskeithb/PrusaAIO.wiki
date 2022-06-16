@@ -1,12 +1,22 @@
-## 24V 5015 Part Cooling Options
+## 24V Fan Options
 
-- 24V Generic
+### 24V 5015 Fan &mdash; Part Cooling
+
 - [24V Mechatronics B5015E24B-BSR](https://www.digikey.com/en/products/detail/mechatronics-fan-group/B5015E24B-BSR/5209731)
 - [24V Delta BFB0524HH](https://www.digikey.com/en/products/detail/delta-electronics/BFB0524HH/1014447)
 - [24V SoundOriginal](https://www.amazon.com/dp/B0755BY9RH)
 
-## 5V 5015 Part Cooling Options (BigTreeTech BTT002 1.0 only)
+### 24V 4010 Fan &mdash; Hotend
 
-- 5V Generic
+- [24V Mechatronics 1570-G4010L24B-RSR-ND ](https://www.digikey.com/en/products/detail/mechatronics-fan-group/G4010L24B-RSR/11492597)
+
+## 5V Fan Options &mdash; BigTreeTech BTT002 1.0 only
+
+### 5V 5015 Fan &mdash; Part Cooling
+
 - [5V Stock Prusa 5015](https://www.prusa3d.com/product/print-fan-mk3-s-mini/)
 - [5V LDO DF5015H05S](https://www.printedsolid.com/products/ldo-5015-5v-blower-fan-df5015h05s)
+
+### 5V 4010 Fan &mdash; Hotend
+
+- [Sunon Fan MF40100v1-1000C-G99](https://www.printedsolid.com/products/ldo-sunon-fan-mf40100v1-1000c-g99)
