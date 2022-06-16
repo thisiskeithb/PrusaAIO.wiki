@@ -3,6 +3,7 @@
 - Generic
 - [24V Mechatronics B5015E24B-BSR](https://www.digikey.com/en/products/detail/mechatronics-fan-group/B5015E24B-BSR/5209731)
 - [24V Delta BFB0524HH](https://www.digikey.com/en/products/detail/delta-electronics/BFB0524HH/1014447)
+- [24V SoundOriginal](https://www.amazon.com/dp/B0755BY9RH)
 
 ## 5V Options (BigTreeTech BTT002 1.0 only)
 
