@@ -1,4 +1,4 @@
-## Thermistor
+## Standard
 
 - [Stock V6 Semitec 104NT](https://www.prusa3d.com/product/hotend-thermistor-e3d/)
 - Generic NTC 100K (Type 1)
