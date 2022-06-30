@@ -38,7 +38,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SK
 | Part Cooling Fan      | `PB7` (FAN0)                    |
 | PINDA V2 / SuperPINDA | `PC13` (Probe)                  |
 | PINDA V2 Thermistor   | `PA3` (TH1)                     |
-| PINDA +5V *           | `PC15` (PWRDET)                 |
+| PINDA 5V*             | `PC15` (PWRDET)                 |
 | BLTouch               | `PE5` + `PC13` (SERVOS + Probe) |
 | Filament Runout       | `PC2` (E0DET)                   |
 | NeoPixels / RGB       | `PE6` (RGB)                     |
@@ -48,7 +48,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SK
 | Z2 Motor              | (E1M)                           |
 | Extruder Motor        | (E0M)                           |
 
-*\* Note: PINDA +5V source can be any available/unused +5V pin*
+*\* Note: PINDA 5V source can be any available/unused 5V pin*
 
 ### SKR V3.0
 
@@ -71,7 +71,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SK
 | Part Cooling Fan      | `PB7` (FAN0)                    |
 | PINDA V2 / SuperPINDA | `PC13` (Probe)                  |
 | PINDA V2 Thermistor   | `PA3` (TH1)                     |
-| PINDA +5V *           | `PC15` (PWRDET)                 |
+| PINDA 5V*             | `PC15` (PWRDET)                 |
 | BLTouch               | `PE5` + `PC13` (SERVOS + Probe) |
 | Filament Runout       | `PC2` (E0DET)                   |
 | NeoPixels / RGB       | `PE6` (RGB)                     |
@@ -81,7 +81,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SK
 | Z2 Motor              | (E1M)                           |
 | Extruder Motor        | (E0M)                           |
 
-*\* Note: PINDA +5V source can be any available/unused +5V pin*
+*\* Note: PINDA 5V source can be any available/unused 5V pin*
 
 ### SKR V2.0 (All Versions)
 
@@ -104,7 +104,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-2/blob/master/Hardware/BIGTR
 | Part Cooling Fan      | `PB7` (FAN0)                   |
 | PINDA V2 / SuperPINDA | `PE4` (Probe)                  |
 | PINDA V2 Thermistor   | `PA3` (TH1)                    |
-| PINDA +5V *           | `PC15` (PWRDET)                |
+| PINDA 5V*             | `PC15` (PWRDET)                |
 | BLTouch               | `PE5` + `PE4` (SERVOS + Probe) |
 | Filament Runout       | `PC2` (E0DET)                  |
 | NeoPixels / RGB       | `PE6` (RGB)                    |
@@ -114,7 +114,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-2/blob/master/Hardware/BIGTR
 | Z2 Motor              | (E1M)                          |
 | Extruder Motor        | (E0M)                          |
 
-*\* Note: PINDA +5V source can be any available/unused +5V pin*
+*\* Note: PINDA 5V source can be any available/unused 5V pin*
 
 ### SKR V1.4 (All Versions)
 
@@ -137,7 +137,7 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master
 | Part Cooling Fan      | `P2.3` (FAN0)                     |
 | PINDA V2 / SuperPINDA | `P0.10` (Probe)                   |
 | PINDA V2 Thermistor   | `P0.23` (TH1)                     |
-| PINDA +5V *           | `PC1.0` (PWRDET)                  |
+| PINDA 5V*             | `PC1.0` (PWRDET)                  |
 | BLTouch               | `P2.0` + `P0.10` (SERVOS + Probe) |
 | Filament Runout       | `P1.26` (E0DET)                   |
 | NeoPixels / RGB       | `P1.24` (NeoPixel)                |
@@ -147,7 +147,7 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master
 | Z2 Motor              | (E1M)                             |
 | Extruder Motor        | (E0M)                             |
 
-*\* Note: PINDA +5V source can be any available/unused +5V pin*
+*\* Note: PINDA 5V source can be any available/unused 5V pin*
 
 ### BTT002 V1.0
 
@@ -170,7 +170,7 @@ Source: <a href="https://github.com/bigtreetech/BTT002-V1.0/blob/master/Hardware
 | Part Cooling Fan      | `PB8` (FAN1)                |
 | PINDA V2 / SuperPINDA | `PD1` (Z-PROBE)             |
 | PINDA V2 Thermistor   | `PC3` (Shared with Z-PROBE) |
-| PINDA +5V *           | (Shared with Z-PROBE)       |
+| PINDA 5V*             | (Shared with Z-PROBE)       |
 | BLTouch               | N/A                         |
 | Filament Runout       | `PA15` (Shared with EXP3)   |
 | NeoPixels / RGB       | N/A                         |
@@ -180,7 +180,7 @@ Source: <a href="https://github.com/bigtreetech/BTT002-V1.0/blob/master/Hardware
 | Z2 Motor              | (ZBM)                       |
 | Extruder Motor        | (EM)                        |
 
-*\* Note: PINDA +5V source can be any available/unused +5V pin*
+*\* Note: PINDA 5V source can be any available/unused 5V pin*
 
 ### SKR Mini E3 V3.0
 
@@ -203,7 +203,7 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/mas
 | Part Cooling Fan      | `PC6` (FAN0)                         |
 | PINDA V2 / SuperPINDA | `PC14` (Shared with Z-Probe)         |
 | PINDA V2 Thermistor   | N/A                                  |
-| PINDA +5V *           | (+5V pin in SPI1 header)             |
+| PINDA 5V*             | (5V pin in SPI1 header)              |
 | BLTouch               | `PA1` + `PC14` (Shared with Z-Probe) |
 | Filament Runout       | `PC15` (E0-STOP)                     |
 | NeoPixels / RGB       | `PA8` (Neo-PWR1)                     |
@@ -213,7 +213,7 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/mas
 | Z2 Motor              | (ZBM)                                |
 | Extruder Motor        | (EM)                                 |
 
-*\* Note: PINDA +5V source can be any available/unused +5V pin*
+*\* Note: PINDA 5V source can be any available/unused 5V pin*
 
 ## Makerbase / MKS
 
@@ -238,7 +238,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/
 | Part Cooling Fan      | `PC14` (FAN1)                |
 | PINDA V2 / SuperPINDA | `PC8` (Z-)                   |
 | PINDA V2 Thermistor   | `PA2` (TH1)                  |
-| PINDA +5V *           | `PC4` (Z+)                   |
+| PINDA 5V*             | `PC4` (Z+)                   |
 | BLTouch               | `PA8` + `PC8` (BLTouch + Z-) |
 | Filament Runout       | `PA4` (MT\_DET1)             |
 | NeoPixels / RGB       | N/A                          |
@@ -248,7 +248,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/
 | Z2 Motor              | (E1)                         |
 | Extruder Motor        | (E0)                         |
 
-*\* Note: PINDA +5V source can be any available/unused +5V pin*
+*\* Note: PINDA 5V source can be any available/unused 5V pin*
 
 ### SGEN_L V2.0
 
@@ -271,7 +271,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hard
 | Part Cooling Fan      | `P2.4` (FAN1)                  |
 | PINDA V2 / SuperPINDA | `P1.25` (Z-)                   |
 | PINDA V2 Thermistor   | `P0.25` (TH2)                  |
-| PINDA +5V *           | `P1.24` (Z+)                   |
+| PINDA 5V*             | `P1.24` (Z+)                   |
 | BLTouch               | `P1.24` + `P1.25` (SERVO + Z-) |
 | Filament Runout       | `P1.28` (X+)                   |
 | NeoPixels / RGB       | N/A                            |
@@ -281,7 +281,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hard
 | Z2 Motor              | (E1)                           |
 | Extruder Motor        | (E0)                           |
 
-*\* Note: PINDA +5V source can be any available/unused +5V pin*
+*\* Note: PINDA 5V source can be any available/unused 5V pin*
 
 ### Robin E3 (All Versions)
 
@@ -304,7 +304,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/h
 | Part Cooling Fan      | `PA8` (FAN0)                  |
 | PINDA V2 / SuperPINDA | `PB1` (Probe)                 |
 | PINDA V2 Thermistor   | N/A                           |
-| PINDA +5V *           | (+5V pin in AUX1 header)      |
+| PINDA 5V*             | (5V pin in AUX1 header)       |
 | BLTouch               | `PA3` + `PB1` (SERVO + Probe) |
 | Filament Runout       | `PB10` (MT-DET)               |
 | NeoPixels / RGB       | `PA2` (NeoPixel)              |
@@ -314,7 +314,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/h
 | Z2 Motor              | (Z2)                          |
 | Extruder Motor        | (E)                           |
 
-*\* Note: PINDA +5V source can be any available/unused +5V pin*
+*\* Note: PINDA 5V source can be any available/unused 5V pin*
 
 ### Robin E3D (All Versions)
 
@@ -337,7 +337,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/h
 | Part Cooling Fan      | `PA8` (FAN0)                  |
 | PINDA V2 / SuperPINDA | `PB1` (Probe)                 |
 | PINDA V2 Thermistor   | N/A                           |
-| PINDA +5V *           | (+5V pin in AUX1 header)      |
+| PINDA 5V*             | (5V pin in AUX1 header)       |
 | BLTouch               | `PA3` + `PB1` (SERVO + Probe) |
 | Filament Runout       | `PB10` (MT-DET)               |
 | NeoPixels / RGB       | `PA2` (NeoPixel)              |
@@ -347,4 +347,4 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/h
 | Z2 Motor              | (Z2)                          |
 | Extruder Motor        | (E)                           |
 
-*\* Note: PINDA +5V source can be any available/unused +5V pin*
+*\* Note: PINDA 5V source can be any available/unused 5V pin*
