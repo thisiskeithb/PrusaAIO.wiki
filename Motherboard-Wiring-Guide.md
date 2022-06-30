@@ -17,7 +17,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 ## BigTreeTech
 
-### SKR V3.0 EZ
+## SKR V3.0 EZ
 
 <p align="center">
 <picture>
@@ -28,7 +28,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SKR%203%20EZ)/BIGTREETECH%20SKR%203%20EZ%20V1.0-PIN.pdf">SKR V3.0 EZ Pins Diagram</a>
 </p>
 
-|                       | Pin #                           |
+|                       | Pin Number / Name               |
 |-----------------------|---------------------------------|
 | Hotend Heater         | `PB3` (HE0)                     |
 | Bed Heater            | `PD7` (BED)                     |
@@ -38,7 +38,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SK
 | Part Cooling Fan      | `PB7` (FAN0)                    |
 | PINDA V2 / SuperPINDA | `PC13` (Probe)                  |
 | PINDA V2 Thermistor   | `PA3` (TH1)                     |
-| PINDA 5V*             | `PC15` (PWRDET)                 |
+| PINDA 5V              | (5V pin in PWRDET)*             |
 | BLTouch               | `PE5` + `PC13` (SERVOS + Probe) |
 | Filament Runout       | `PC2` (E0DET)                   |
 | NeoPixels / RGB       | `PE6` (RGB)                     |
@@ -50,7 +50,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SK
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-### SKR V3.0
+## SKR V3.0
 
 <p align="center">
 <picture>
@@ -61,7 +61,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SK
 Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SKR%203)/BIGTREETECH%20SKR%203-PIN.pdf">SKR V3.0 Pins Diagram</a>
 </p>
 
-|                       | Pin #                           |
+|                       | Pin Number / Name               |
 |-----------------------|---------------------------------|
 | Hotend Heater         | `PB3` (HE0)                     |
 | Bed Heater            | `PD7` (BED)                     |
@@ -71,7 +71,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SK
 | Part Cooling Fan      | `PB7` (FAN0)                    |
 | PINDA V2 / SuperPINDA | `PC13` (Probe)                  |
 | PINDA V2 Thermistor   | `PA3` (TH1)                     |
-| PINDA 5V*             | `PC15` (PWRDET)                 |
+| PINDA 5V              | (5V pin in PWRDET)*             |
 | BLTouch               | `PE5` + `PC13` (SERVOS + Probe) |
 | Filament Runout       | `PC2` (E0DET)                   |
 | NeoPixels / RGB       | `PE6` (RGB)                     |
@@ -83,7 +83,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SK
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-### SKR V2.0 (All Versions)
+## SKR V2.0 (All Versions)
 
 <p align="center">
 <picture>
@@ -94,7 +94,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SK
 Source: <a href="https://github.com/bigtreetech/SKR-2/blob/master/Hardware/BIGTREETECH%20SKR%202-Pin.pdf">SKR V2.0 Pins Diagram</a>
 </p>
 
-|                       | Pin #                          |
+|                       | Pin Number / Name              |
 |-----------------------|--------------------------------|
 | Hotend Heater         | `PB3` (HE0)                    |
 | Bed Heater            | `PD7` (BED)                    |
@@ -104,7 +104,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-2/blob/master/Hardware/BIGTR
 | Part Cooling Fan      | `PB7` (FAN0)                   |
 | PINDA V2 / SuperPINDA | `PE4` (Probe)                  |
 | PINDA V2 Thermistor   | `PA3` (TH1)                    |
-| PINDA 5V*             | `PC15` (PWRDET)                |
+| PINDA 5V              | (5V pin in PWRDET)*            |
 | BLTouch               | `PE5` + `PE4` (SERVOS + Probe) |
 | Filament Runout       | `PC2` (E0DET)                  |
 | NeoPixels / RGB       | `PE6` (RGB)                    |
@@ -116,7 +116,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-2/blob/master/Hardware/BIGTR
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-### SKR V1.4 (All Versions)
+## SKR V1.4 (All Versions)
 
 <p align="center">
 <picture>
@@ -127,7 +127,7 @@ Source: <a href="https://github.com/bigtreetech/SKR-2/blob/master/Hardware/BIGTR
 Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master/BTT%20SKR%20V1.4/Hardware/BTT%20SKR%20V1.4PIN.pdf">SKR V1.4 Pins Diagram</a>
 </p>
 
-|                       | Pin #                             |
+|                       | Pin Number / Name                 |
 |-----------------------|-----------------------------------|
 | Hotend Heater         | `P2.7` (HE0)                      |
 | Bed Heater            | `P2.5` (BED)                      |
@@ -137,7 +137,7 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master
 | Part Cooling Fan      | `P2.3` (FAN0)                     |
 | PINDA V2 / SuperPINDA | `P0.10` (Probe)                   |
 | PINDA V2 Thermistor   | `P0.23` (TH1)                     |
-| PINDA 5V*             | `PC1.0` (PWRDET)                  |
+| PINDA 5V              | (5V pin in PWRDET)*               |
 | BLTouch               | `P2.0` + `P0.10` (SERVOS + Probe) |
 | Filament Runout       | `P1.26` (E0DET)                   |
 | NeoPixels / RGB       | `P1.24` (NeoPixel)                |
@@ -149,7 +149,7 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-### BTT002 V1.0
+## BTT002 V1.0
 
 <p align="center">
 <picture>
@@ -160,7 +160,7 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master
 Source: <a href="https://github.com/bigtreetech/BTT002-V1.0/blob/master/Hardware/BTT002%20V1.0%20PIN.pdf">BTT002 V1.0 Pins Diagram</a>
 </p>
 
-|                       | Pin #                       |
+|                       | Pin Number / Name           |
 |-----------------------|-----------------------------|
 | Hotend Heater         | `PE6` (HE)                  |
 | Bed Heater            | `PE5` (BED OUT)             |
@@ -170,7 +170,7 @@ Source: <a href="https://github.com/bigtreetech/BTT002-V1.0/blob/master/Hardware
 | Part Cooling Fan      | `PB8` (FAN1)                |
 | PINDA V2 / SuperPINDA | `PD1` (Z-PROBE)             |
 | PINDA V2 Thermistor   | `PC3` (Shared with Z-PROBE) |
-| PINDA 5V*             | (Shared with Z-PROBE)       |
+| PINDA 5V              | (Shared with Z-PROBE)       |
 | BLTouch               | N/A                         |
 | Filament Runout       | `PA15` (Shared with EXP3)   |
 | NeoPixels / RGB       | N/A                         |
@@ -180,9 +180,8 @@ Source: <a href="https://github.com/bigtreetech/BTT002-V1.0/blob/master/Hardware
 | Z2 Motor              | (ZBM)                       |
 | Extruder Motor        | (EM)                        |
 
-*\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-### SKR Mini E3 V3.0
+## SKR Mini E3 V3.0
 
 <p align="center">
 <picture>
@@ -193,7 +192,7 @@ Source: <a href="https://github.com/bigtreetech/BTT002-V1.0/blob/master/Hardware
 Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/master/hardware/BTT%20SKR%20MINI%20E3%20V3.0/Hardware/BTT%20E3%20SKR%20MINI%20V3.0_PIN.pdf">SKR Mini E3 V3.0 Pins Diagram</a>
 </p>
 
-|                       | Pin #                                |
+|                       | Pin Number / Name                    |
 |-----------------------|--------------------------------------|
 | Hotend Heater         | `PC8` (E0)                           |
 | Bed Heater            | `PC9` (HB)                           |
@@ -203,7 +202,7 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/mas
 | Part Cooling Fan      | `PC6` (FAN0)                         |
 | PINDA V2 / SuperPINDA | `PC14` (Shared with Z-Probe)         |
 | PINDA V2 Thermistor   | N/A                                  |
-| PINDA 5V*             | (5V pin in SPI1 header)              |
+| PINDA 5V              | (5V pin in SPI1)*                    |
 | BLTouch               | `PA1` + `PC14` (Shared with Z-Probe) |
 | Filament Runout       | `PC15` (E0-STOP)                     |
 | NeoPixels / RGB       | `PA8` (Neo-PWR1)                     |
@@ -217,7 +216,7 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/mas
 
 ## Makerbase / MKS
 
-### Robin Nano V3.0
+## Robin Nano V3.0
 
 <p align="center">
 <picture>
@@ -228,7 +227,7 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/mas
 Source: <a href="https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/hardware/MKS%20Robin%20Nano%20V3.0_004/MKS%20Robin%20Nano%20V3.0_004%20PIN.pdf">Robin Nano V3.0 Pins Diagram</a>
 </p>
 
-|                       | Pin #                        |
+|                       | Pin Number / Name            |
 |-----------------------|------------------------------|
 | Hotend Heater         | `PE5` (HE0)                  |
 | Bed Heater            | `PA0` (BED)                  |
@@ -238,7 +237,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/
 | Part Cooling Fan      | `PC14` (FAN1)                |
 | PINDA V2 / SuperPINDA | `PC8` (Z-)                   |
 | PINDA V2 Thermistor   | `PA2` (TH1)                  |
-| PINDA 5V*             | `PC4` (Z+)                   |
+| PINDA 5V              | (5V pin in Z- or Z+)*        |
 | BLTouch               | `PA8` + `PC8` (BLTouch + Z-) |
 | Filament Runout       | `PA4` (MT\_DET1)             |
 | NeoPixels / RGB       | N/A                          |
@@ -250,7 +249,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-### SGEN_L V2.0
+## SGEN_L V2.0
 
 <p align="center">
 <picture>
@@ -261,7 +260,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/
 Source: <a href="https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/MKS%20SGEN_L%20V2.0_003/MKS%20SGEN_L%20V2.0_003%20PIN.pdf">SGEN_L V2.0 Pins Diagram</a>
 </p>
 
-|                       | Pin #                          |
+|                       | Pin Number / Name              |
 |-----------------------|--------------------------------|
 | Hotend Heater         | `P2.7` (HE0)                   |
 | Bed Heater            | `P2.5` (BED)                   |
@@ -271,7 +270,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hard
 | Part Cooling Fan      | `P2.4` (FAN1)                  |
 | PINDA V2 / SuperPINDA | `P1.25` (Z-)                   |
 | PINDA V2 Thermistor   | `P0.25` (TH2)                  |
-| PINDA 5V*             | `P1.24` (Z+)                   |
+| PINDA 5V              | (5V pin in Z- or Z+)*          |
 | BLTouch               | `P1.24` + `P1.25` (SERVO + Z-) |
 | Filament Runout       | `P1.28` (X+)                   |
 | NeoPixels / RGB       | N/A                            |
@@ -283,7 +282,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hard
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-### Robin E3 (All Versions)
+## Robin E3 (All Versions)
 
 <p align="center">
 <picture>
@@ -294,7 +293,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hard
 Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/MKS%20Robin%20E3%20V1.1_004/MKS%20Robin%20E3%20V1.1_004%20PIN.pdf">Robin E3 Pins Diagram</a>
 </p>
 
-|                       | Pin #                         |
+|                       | Pin Number / Name             |
 |-----------------------|-------------------------------|
 | Hotend Heater         | `PC9` (HE0)                   |
 | Bed Heater            | `PC8` (H-BED)                 |
@@ -304,7 +303,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/h
 | Part Cooling Fan      | `PA8` (FAN0)                  |
 | PINDA V2 / SuperPINDA | `PB1` (Probe)                 |
 | PINDA V2 Thermistor   | N/A                           |
-| PINDA 5V*             | (5V pin in AUX1 header)       |
+| PINDA 5V              | (5V pin in AUX1)*             |
 | BLTouch               | `PA3` + `PB1` (SERVO + Probe) |
 | Filament Runout       | `PB10` (MT-DET)               |
 | NeoPixels / RGB       | `PA2` (NeoPixel)              |
@@ -316,7 +315,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/h
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-### Robin E3D (All Versions)
+## Robin E3D (All Versions)
 
 <p align="center">
 <picture>
@@ -327,7 +326,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/h
 Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/MKS%20Robin%20E3D%20V1.1_003/MKS%20Robin%20E3D%20V1.1_003%20PIN.pdf">Robin E3D Pins Diagram</a>
 </p>
 
-|                       | Pin #                                                                                                                                                                                |
+|                       | Pin Number / Name             |
 |-----------------------|-------------------------------|
 | Hotend Heater         | `PC9` (HE0)                   |
 | Bed Heater            | `PC8` (H-BED)                 |
@@ -337,7 +336,7 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/h
 | Part Cooling Fan      | `PA8` (FAN0)                  |
 | PINDA V2 / SuperPINDA | `PB1` (Probe)                 |
 | PINDA V2 Thermistor   | N/A                           |
-| PINDA 5V*             | (5V pin in AUX1 header)       |
+| PINDA 5V              | (5V pin in AUX1)*             |
 | BLTouch               | `PA3` + `PB1` (SERVO + Probe) |
 | Filament Runout       | `PB10` (MT-DET)               |
 | NeoPixels / RGB       | `PA2` (NeoPixel)              |
