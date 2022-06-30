@@ -220,9 +220,9 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/mas
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176597479-ad247477-1406-4beb-843e-1ee932035ce5.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176597455-b74a4a33-8625-4496-b4a3-12e9d21fcd2d.png">
-  <img alt="Robin Nano V3.0 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176597455-b74a4a33-8625-4496-b4a3-12e9d21fcd2d.png" width="75%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176692442-cfdc8dcc-c198-435c-a149-14ce07f82296.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176692407-24e23f3a-a3d0-404e-9290-4f26f2b44e8a.png">
+  <img alt="Robin Nano V3.0 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176692407-24e23f3a-a3d0-404e-9290-4f26f2b44e8a.png" width="75%">
 </picture>
 Source: <a href="https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/hardware/MKS%20Robin%20Nano%20V3.0_004/MKS%20Robin%20Nano%20V3.0_004%20PIN.pdf">Robin Nano V3.0 Pins Diagram</a>
 </p>
@@ -253,9 +253,9 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176597410-1ca3ef58-ed03-40ba-ac3c-c2a955b9fbfd.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176597363-b8ba8e7f-f68b-49b4-9112-3f3894c57c34.png">
-  <img alt="SGEN_L V2.0 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176597363-b8ba8e7f-f68b-49b4-9112-3f3894c57c34.png" width="75%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176692244-c4b7d7ab-c980-4444-ba3b-86a0a8ea4d09.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176692227-9c9687ae-5b32-4b86-91d8-7c259435092a.png">
+  <img alt="SGEN_L V2.0 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176692227-9c9687ae-5b32-4b86-91d8-7c259435092a.png" width="75%">
 </picture>
 Source: <a href="https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/MKS%20SGEN_L%20V2.0_003/MKS%20SGEN_L%20V2.0_003%20PIN.pdf">SGEN_L V2.0 Pins Diagram</a>
 </p>
@@ -286,9 +286,9 @@ Source: <a href="https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hard
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176597314-e30db13a-e7f2-4625-a526-1d146118c9af.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176597287-375889fd-7743-4465-ba91-5f1ea68fc5cb.png">
-  <img alt="Robin E3 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176597287-375889fd-7743-4465-ba91-5f1ea68fc5cb.png" width="75%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176692128-9026afd4-5b6d-4fc9-9c8a-bc8d60836bf1.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176692040-f9b6db4c-0c31-44f4-aa93-10b3de8e2411.png">
+  <img alt="Robin E3 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176692040-f9b6db4c-0c31-44f4-aa93-10b3de8e2411.png" width="75%">
 </picture>
 Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/MKS%20Robin%20E3%20V1.1_004/MKS%20Robin%20E3%20V1.1_004%20PIN.pdf">Robin E3 Pins Diagram</a>
 </p>
@@ -319,9 +319,9 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/h
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176597239-7a279323-9033-473a-a422-47980b9add29.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176597211-c360e4ea-47ba-483d-a07f-385052bf27bd.png">
-  <img alt="Robin E3D Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176597211-c360e4ea-47ba-483d-a07f-385052bf27bd.png" width="75%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176691715-a13e635b-7610-49ee-a28c-97b3e2b235b2.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176691603-a0d969d2-f0ba-47af-80e0-3bcc3fef3fe7.png">
+  <img alt="Robin E3D Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176691603-a0d969d2-f0ba-47af-80e0-3bcc3fef3fe7.png" width="75%">
 </picture>
 Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/MKS%20Robin%20E3D%20V1.1_003/MKS%20Robin%20E3D%20V1.1_003%20PIN.pdf">Robin E3D Pins Diagram</a>
 </p>
