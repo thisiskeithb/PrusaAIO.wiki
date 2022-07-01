@@ -1,6 +1,6 @@
 To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://www.printedsolid.com/products/skr-extend-cable-kit) which converts Prusa's wiring to JST connectors (not needed for BTT002).
 
-## Table of Contents
+# Table of Contents
 
 - [BigTreeTech](#bigtreetech)
   * [SKR V3.0 EZ](#skr-v30-ez)
@@ -15,7 +15,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
   * [Robin E3 (All Versions)](#robin-e3-all-versions)
   * [Robin E3D (All Versions)](#robin-e3d-all-versions)
 
-## BigTreeTech
+# BigTreeTech
 
 ## SKR V3.0 EZ
 
@@ -214,7 +214,7 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/mas
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-## Makerbase / MKS
+# Makerbase / MKS
 
 ## Robin Nano V3.0
 
