@@ -1,4 +1,4 @@
-<p align="center"><img src="https://user-images.githubusercontent.com/13375512/178472018-9017c55b-11c4-49c1-9ddd-48ea07fe9119.png" height="300" alt="Prusa Bear" /></p>
+<p align="center"><img src="https://github.com/thisiskeithb/PrusaAIO/blob/prusa-aio-bugfix-2.1.x/buildroot/share/pixmaps/logo/Prusa_AIO_Black_Bear_Marlin.png?raw=true" height="300" alt="Prusa Bear" /></p>
 
 <h1 align="center">Welcome to the Prusa All-in-One Wiki!</h1>
 
