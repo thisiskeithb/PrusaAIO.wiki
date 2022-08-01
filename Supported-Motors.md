@@ -16,9 +16,9 @@
 - Stock 1.8° X/Y
 
 ## 0.9° Stepper Motors
-- [LDO-42STH40-1684MAC aka LDO-42STH38-1684MAC](https://www.printedsolid.com/products/ldo-nema-17-motor-power-ldo-42sth40-1684)
-- [LDO-42STH47-1684MAC aka LDO-42STH48-1684MAC](https://www.printedsolid.com/products/ldo-nema-17-motor-ldo-42sth47-1684mac)
-- [Moons 0.9° MS17HA6P4100](https://www.moonsindustries.com/p/nema-17-high-precision-hybrid-stepper-motors/ms17ha6p4100-000004611110015924)
+- [LDO 0.9° Stepper - LDO-42STH40-1684MAC aka LDO-42STH38-1684MAC](https://www.printedsolid.com/products/ldo-nema-17-motor-power-ldo-42sth40-1684)
+- [LDO 0.9° Stepper - LDO-42STH47-1684MAC aka LDO-42STH48-1684MAC](https://www.printedsolid.com/products/ldo-nema-17-motor-ldo-42sth47-1684mac)
+- [Moons 0.9° - MS17HA6P4100](https://www.moonsindustries.com/p/nema-17-high-precision-hybrid-stepper-motors/ms17ha6p4100-000004611110015924)
 
 # Z Axis
 
