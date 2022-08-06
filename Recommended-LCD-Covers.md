@@ -3,7 +3,7 @@
 | 3D Model                                                                                                       | Designer         |
 |----------------------------------------------------------------------------------------------------------------|------------------|
 | [Prusa Bear LCD cover](https://github.com/gregsaun/prusa_i3_bear_upgrade/tree/master/optional_parts/lcd_cover) | Grégoire Saunier |
-| [Prusa Bear - LCD cover (remix)](https://www.printables.com/model/140271-prusa-bear-lcd-cover-remix)           | Jester80         |
+| [Prusa Bear LCD cover (remix)](https://www.printables.com/model/140271-prusa-bear-lcd-cover-remix)           | Jester80         |
 
 # OLED RepRapDiscount Smart Controller 
 
