@@ -1,9 +1,16 @@
-## Changes to Start G-code
+# Changes to Start G-code
 The `W` in Průša's `G28 W ; home all without mesh bed level` default G-code does not exist in Marlin and [`G80 ; mesh bed leveling`](https://marlinfw.org/docs/gcode/G080.html) cancels the current motion mode, so no bed leveling will take place.
 
 Below are some example start G-code scripts from popular slicers to get you started.
 
-### PrusaSlicer
+# Table of Contents
+
+- [PrusaSlicer](#prusaslicer)
+- [Cura](#cura)
+- [IdeaMaker](#ideamaker)
+- [Simplify3D](#simplify3D)
+
+# PrusaSlicer
 - Set your G-code flavor to "Marlin 2" under "Printer Settings" -> "General" -> "Firmware" -> "G-code flavor".
 - Paste the start G-code block below in the "Custom G-code" section under "Printer Settings".
 - Use the "Custom G-code" section under "Filament Settings" to add the [Linear Advance](https://marlinfw.org/docs/features/lin_advance.html) (`M900 K0.0`) value since it can be saved on a per-filament basis.
@@ -26,7 +33,7 @@ G1 X100.0 E12.5 F1000.0 ; intro line
 G92 E0.0
 ```
 
-### Cura
+# Cura
 Paste the start G-code block below in the "Start G-code" section. Add your [Linear Advance](https://marlinfw.org/docs/features/lin_advance.html) (`M900 K0.0`) value in the start G-code block below:
 ```gcode
 G90 ; use absolute coordinates
@@ -47,7 +54,7 @@ G1 X60.0 E9.0 F1000.0 ; intro line
 G1 X100.0 E12.5 F1000.0 ; intro line
 G92 E0.0
 ```
-### IdeaMaker
+# IdeaMaker
 Paste the start G-code block below in the filament's "Start G-code" section. Add your [Linear Advance](https://marlinfw.org/docs/features/lin_advance.html) (`M900 K0.0`) value in the start G-code block below:
 ```gcode
 G90 ; use absolute coordinates
@@ -69,7 +76,7 @@ G1 X100.0 E12.5 F1000.0 ; intro line
 G92 E0.0
 ```
 
-### Simplify3D
+# Simplify3D
 Paste the start G-code block below in the "Starting Script" section. Add your [Linear Advance](https://marlinfw.org/docs/features/lin_advance.html) (`M900 K0.0`) value in the start G-code block below:
 ```gcode
 G90 ; use absolute coordinates
