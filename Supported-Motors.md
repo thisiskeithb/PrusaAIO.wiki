@@ -2,7 +2,7 @@
 
 ## 1.8° Stepper Motors
 - Stock 1.8° Extruder
-- Bondtech/Motech 1.8° (included with Bondtech BMG Upgrade)
+- Bondtech 1.8° (included with Bondtech BMG Upgrade)
 
 ## 0.9° Stepper Motors
 - [LDO 0.9° Slim Power Stepper - LDO-42STH25-1404MAC](https://www.printedsolid.com/products/ldo-nema-17-motor-pancake-ldo-42sth25-1404)
