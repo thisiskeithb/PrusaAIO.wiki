@@ -28,25 +28,26 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SKR%203%20EZ)/BIGTREETECH%20SKR%203%20EZ%20V1.0-PIN.pdf">SKR V3.0 EZ Pins Diagram</a>
 </p>
 
-|                       | Pin Number / Name               |
-|-----------------------|---------------------------------|
-| Hotend Heater         | `PB3` (HE0)                     |
-| Bed Heater            | `PD7` (BED)                     |
-| Hotend Thermistor     | `PA2` (TH0)                     |
-| Bed Thermistor        | `PA1` (TB)                      |
-| Hotend Cooling Fan    | `PB6` (FAN1)                    |
-| Part Cooling Fan      | `PB7` (FAN0)                    |
-| PINDA V2 / SuperPINDA | `PC13` (Probe)                  |
-| PINDA V2 Thermistor   | `PA3` (TH1)                     |
-| PINDA 5V              | (5V pin in PWRDET)*             |
-| BLTouch               | `PE5` + `PC13` (SERVOS + Probe) |
-| Filament Runout       | `PC2` (E0DET)                   |
-| NeoPixels / RGB       | `PE6` (RGB)                     |
-| X Motor               | (XM)                            |
-| Y Motor               | (YM)                            |
-| Z1 Motor              | (ZAM)                           |
-| Z2 Motor              | (E1M)                           |
-| Extruder Motor        | (E0M)                           |
+|                            | Pin Number / Name               |
+|----------------------------|---------------------------------|
+| Hotend Heater              | `PB3` (HE0)                     |
+| Bed Heater                 | `PD7` (BED)                     |
+| Hotend Thermistor          | `PA2` (TH0)                     |
+| Bed Thermistor             | `PA1` (TB)                      |
+| Hotend Cooling Fan         | `PB6` (FAN1)                    |
+| Part Cooling Fan           | `PB7` (FAN0)                    |
+| Motherboard Fan (Optional) | `PB5` (FAN2)                    |
+| PINDA V2 / SuperPINDA      | `PC13` (Probe)                  |
+| PINDA V2 Thermistor        | `PA3` (TH1)                     |
+| PINDA 5V                   | (5V pin in PWRDET)*             |
+| BLTouch                    | `PE5` + `PC13` (SERVOS + Probe) |
+| Filament Runout            | `PC2` (E0DET)                   |
+| NeoPixels / RGB            | `PE6` (RGB)                     |
+| X Motor                    | (XM)                            |
+| Y Motor                    | (YM)                            |
+| Z1 Motor                   | (ZAM)                           |
+| Z2 Motor                   | (E1M)                           |
+| Extruder Motor             | (E0M)                           |
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
@@ -61,25 +62,26 @@ Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SK
 Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SKR%203)/BIGTREETECH%20SKR%203-PIN.pdf">SKR V3.0 Pins Diagram</a>
 </p>
 
-|                       | Pin Number / Name               |
-|-----------------------|---------------------------------|
-| Hotend Heater         | `PB3` (HE0)                     |
-| Bed Heater            | `PD7` (BED)                     |
-| Hotend Thermistor     | `PA2` (TH0)                     |
-| Bed Thermistor        | `PA1` (TB)                      |
-| Hotend Cooling Fan    | `PB6` (FAN1)                    |
-| Part Cooling Fan      | `PB7` (FAN0)                    |
-| PINDA V2 / SuperPINDA | `PC13` (Probe)                  |
-| PINDA V2 Thermistor   | `PA3` (TH1)                     |
-| PINDA 5V              | (5V pin in PWRDET)*             |
-| BLTouch               | `PE5` + `PC13` (SERVOS + Probe) |
-| Filament Runout       | `PC2` (E0DET)                   |
-| NeoPixels / RGB       | `PE6` (RGB)                     |
-| X Motor               | (XM)                            |
-| Y Motor               | (YM)                            |
-| Z1 Motor              | (ZAM)                           |
-| Z2 Motor              | (E1M)                           |
-| Extruder Motor        | (E0M)                           |
+|                            | Pin Number / Name               |
+|----------------------------|---------------------------------|
+| Hotend Heater              | `PB3` (HE0)                     |
+| Bed Heater                 | `PD7` (BED)                     |
+| Hotend Thermistor          | `PA2` (TH0)                     |
+| Bed Thermistor             | `PA1` (TB)                      |
+| Hotend Cooling Fan         | `PB6` (FAN1)                    |
+| Part Cooling Fan           | `PB7` (FAN0)                    |
+| Motherboard Fan (Optional) | `PB5` (FAN2)                    |
+| PINDA V2 / SuperPINDA      | `PC13` (Probe)                  |
+| PINDA V2 Thermistor        | `PA3` (TH1)                     |
+| PINDA 5V                   | (5V pin in PWRDET)*             |
+| BLTouch                    | `PE5` + `PC13` (SERVOS + Probe) |
+| Filament Runout            | `PC2` (E0DET)                   |
+| NeoPixels / RGB            | `PE6` (RGB)                     |
+| X Motor                    | (XM)                            |
+| Y Motor                    | (YM)                            |
+| Z1 Motor                   | (ZAM)                           |
+| Z2 Motor                   | (E1M)                           |
+| Extruder Motor             | (E0M)                           |
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
@@ -94,25 +96,26 @@ Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SK
 Source: <a href="https://github.com/bigtreetech/SKR-2/blob/master/Hardware/BIGTREETECH%20SKR%202-Pin.pdf">SKR V2.0 Pins Diagram</a>
 </p>
 
-|                       | Pin Number / Name              |
-|-----------------------|--------------------------------|
-| Hotend Heater         | `PB3` (HE0)                    |
-| Bed Heater            | `PD7` (BED)                    |
-| Hotend Thermistor     | `PA2` (TH0)                    |
-| Bed Thermistor        | `PA1` (TB)                     |
-| Hotend Cooling Fan    | `PB6` (FAN1)                   |
-| Part Cooling Fan      | `PB7` (FAN0)                   |
-| PINDA V2 / SuperPINDA | `PE4` (Probe)                  |
-| PINDA V2 Thermistor   | `PA3` (TH1)                    |
-| PINDA 5V              | (5V pin in PWRDET)*            |
-| BLTouch               | `PE5` + `PE4` (SERVOS + Probe) |
-| Filament Runout       | `PC2` (E0DET)                  |
-| NeoPixels / RGB       | `PE6` (RGB)                    |
-| X Motor               | (XM)                           |
-| Y Motor               | (YM)                           |
-| Z1 Motor              | (ZMA)                          |
-| Z2 Motor              | (E1M)                          |
-| Extruder Motor        | (E0M)                          |
+|                            | Pin Number / Name              |
+|----------------------------|--------------------------------|
+| Hotend Heater              | `PB3` (HE0)                    |
+| Bed Heater                 | `PD7` (BED)                    |
+| Hotend Thermistor          | `PA2` (TH0)                    |
+| Bed Thermistor             | `PA1` (TB)                     |
+| Hotend Cooling Fan         | `PB6` (FAN1)                   |
+| Part Cooling Fan           | `PB7` (FAN0)                   |
+| Motherboard Fan (Optional) | `PB5` (FAN2)                   |
+| PINDA V2 / SuperPINDA      | `PE4` (Probe)                  |
+| PINDA V2 Thermistor        | `PA3` (TH1)                    |
+| PINDA 5V                   | (5V pin in PWRDET)*            |
+| BLTouch                    | `PE5` + `PE4` (SERVOS + Probe) |
+| Filament Runout            | `PC2` (E0DET)                  |
+| NeoPixels / RGB            | `PE6` (RGB)                    |
+| X Motor                    | (XM)                           |
+| Y Motor                    | (YM)                           |
+| Z1 Motor                   | (ZMA)                          |
+| Z2 Motor                   | (E1M)                          |
+| Extruder Motor             | (E0M)                          |
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
@@ -227,25 +230,26 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/mas
 Source: <a href="https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/hardware/MKS%20Robin%20Nano%20V3.0_004/MKS%20Robin%20Nano%20V3.0_004%20PIN.pdf">Robin Nano V3.0 Pins Diagram</a>
 </p>
 
-|                       | Pin Number / Name            |
-|-----------------------|------------------------------|
-| Hotend Heater         | `PE5` (HE0)                  |
-| Bed Heater            | `PA0` (BED)                  |
-| Hotend Thermistor     | `PC1` (TH0)                  |
-| Bed Thermistor        | `PC0` (TB1)                  |
-| Hotend Cooling Fan    | `PB1` (FAN2)                 |
-| Part Cooling Fan      | `PC14` (FAN1)                |
-| PINDA V2 / SuperPINDA | `PC8` (Z-)                   |
-| PINDA V2 Thermistor   | `PA2` (TH1)                  |
-| PINDA 5V              | (5V pin in Z- or Z+)*        |
-| BLTouch               | `PA8` + `PC8` (BLTouch + Z-) |
-| Filament Runout       | `PA4` (MT\_DET1)             |
-| NeoPixels / RGB       | N/A                          |
-| X Motor               | (X)                          |
-| Y Motor               | (Y)                          |
-| Z1 Motor              | (Z1)                         |
-| Z2 Motor              | (E1)                         |
-| Extruder Motor        | (E0)                         |
+|                            | Pin Number / Name            |
+|----------------------------|------------------------------|
+| Hotend Heater              | `PE5` (HE0)                  |
+| Bed Heater                 | `PA0` (BED)                  |
+| Hotend Thermistor          | `PC1` (TH0)                  |
+| Bed Thermistor             | `PC0` (TB1)                  |
+| Hotend Cooling Fan         | `PB1` (FAN2)                 |
+| Part Cooling Fan           | `PC14` (FAN1)                |
+| Motherboard Fan (Optional) | `PB0` (HE1)                  |
+| PINDA V2 / SuperPINDA      | `PC8` (Z-)                   |
+| PINDA V2 Thermistor        | `PA2` (TH1)                  |
+| PINDA 5V                   | (5V pin in Z- or Z+)*        |
+| BLTouch                    | `PA8` + `PC8` (BLTouch + Z-) |
+| Filament Runout            | `PA4` (MT\_DET1)             |
+| NeoPixels / RGB            | N/A                          |
+| X Motor                    | (X)                          |
+| Y Motor                    | (Y)                          |
+| Z1 Motor                   | (Z1)                         |
+| Z2 Motor                   | (E1)                         |
+| Extruder Motor             | (E0)                         |
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
@@ -260,25 +264,26 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/
 Source: <a href="https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/MKS%20SGEN_L%20V2.0_003/MKS%20SGEN_L%20V2.0_003%20PIN.pdf">SGEN_L V2.0 Pins Diagram</a>
 </p>
 
-|                       | Pin Number / Name              |
-|-----------------------|--------------------------------|
-| Hotend Heater         | `P2.7` (HE0)                   |
-| Bed Heater            | `P2.5` (BED)                   |
-| Hotend Thermistor     | `P0.23` (TH1)                  |
-| Bed Thermistor        | `P0.24` (TB1)                  |
-| Hotend Cooling Fan    | `P1.4` (FAN2)                  |
-| Part Cooling Fan      | `P2.4` (FAN1)                  |
-| PINDA V2 / SuperPINDA | `P1.25` (Z-)                   |
-| PINDA V2 Thermistor   | `P0.25` (TH2)                  |
-| PINDA 5V              | (5V pin in Z- or Z+)*          |
-| BLTouch               | `P1.24` + `P1.25` (SERVO + Z-) |
-| Filament Runout       | `P1.28` (X+)                   |
-| NeoPixels / RGB       | N/A                            |
-| X Motor               | (X)                            |
-| Y Motor               | (Y)                            |
-| Z1 Motor              | (Z1)                           |
-| Z2 Motor              | (E1)                           |
-| Extruder Motor        | (E0)                           |
+|                            | Pin Number / Name              |
+|----------------------------|--------------------------------|
+| Hotend Heater              | `P2.7` (HE0)                   |
+| Bed Heater                 | `P2.5` (BED)                   |
+| Hotend Thermistor          | `P0.23` (TH1)                  |
+| Bed Thermistor             | `P0.24` (TB1)                  |
+| Hotend Cooling Fan         | `P1.4` (FAN2)                  |
+| Part Cooling Fan           | `P2.4` (FAN1)                  |
+| Motherboard Fan (Optional) | `P2.6` (HE1)                   |
+| PINDA V2 / SuperPINDA      | `P1.25` (Z-)                   |
+| PINDA V2 Thermistor        | `P0.25` (TH2)                  |
+| PINDA 5V                   | (5V pin in Z- or Z+)*          |
+| BLTouch                    | `P1.24` + `P1.25` (SERVO + Z-) |
+| Filament Runout            | `P1.28` (X+)                   |
+| NeoPixels / RGB            | N/A                            |
+| X Motor                    | (X)                            |
+| Y Motor                    | (Y)                            |
+| Z1 Motor                   | (Z1)                           |
+| Z2 Motor                   | (E1)                           |
+| Extruder Motor             | (E0)                           |
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
