@@ -7,4 +7,4 @@
 # High Temperature
  
  - [Slice Engineering 450°C High Temperature Thermistor](https://www.sliceengineering.com/products/thermistor-high-temperature?variant=36948577452194)
- - [Dyze Design 500°C High Temperature Thermistor](https://dyzedesign.com/shop/accessories/thermistor-300c-500c/)
+ - [Trianglelab T-D500 500°C High Temperature Thermistor](https://www.amazon.com/dp/B0888NJ63W/)
