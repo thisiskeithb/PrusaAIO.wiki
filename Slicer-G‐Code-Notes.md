@@ -94,7 +94,7 @@ M900 K0.0 ; place your linear advance value here
 M104 S170 ; preheat hotend to 170
 M140 S{material_bed_temperature_layer_0} ; set bed temp
 M190 S{material_bed_temperature_layer_0} ; wait for bed temp
-28 ; home all
+G28 ; home all
 G29 L1 ; load mesh from slot 1
 G29 J ; 3 point alignment
 G1 X0 Z0.6 Y-3.0 F1000.0 ; go outside print area
