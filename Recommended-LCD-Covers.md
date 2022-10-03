@@ -1,10 +1,12 @@
 <!-- omit in toc -->
+
 # Table of Contents
 
 - [Stock RepRapDiscount Smart Controller](#stock-reprapdiscount-smart-controller)
 - [OLED RepRapDiscount Smart Controller](#oled-reprapdiscount-smart-controller)
 - [BigTreeTech Dual Mode TFT (TFT35 V3.0)](#bigtreetech-dual-mode-tft--tft35-v30-)
 - [Mini 12864 with NeoPixel RGB](#mini-12864-with-neopixel-rgb)
+
 <!-- omit in toc -->
 
 # Stock RepRapDiscount Smart Controller
