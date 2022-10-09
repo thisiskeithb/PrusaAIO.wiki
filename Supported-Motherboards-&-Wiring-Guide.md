@@ -20,14 +20,13 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 ## SKR V3.0 EZ
 
-<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176595583-60f02bd2-d548-417c-a033-778920847cab.png">
   <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176595522-a9f90e92-f702-4c62-a088-a30c0bce3150.png">
   <img alt="SKR V3.0 EZ Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176595522-a9f90e92-f702-4c62-a088-a30c0bce3150.png" width="75%">
 </picture>
 
-Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SKR%203%20EZ)/BIGTREETECH%20SKR%203%20EZ%20V1.0-PIN.pdf">SKR V3.0 EZ Pins Diagram</a>
+<p align="center">Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SKR%203%20EZ)/BIGTREETECH%20SKR%203%20EZ%20V1.0-PIN.pdf">SKR V3.0 EZ Pins Diagram</a>
 </p>
 
 |                            | Pin Number / Name               |
@@ -55,14 +54,13 @@ Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SK
 
 ## SKR V3.0
 
-<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176595869-afa56844-14de-48d5-9936-3c3e6713f82d.png">
   <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176595824-15d29f69-625e-42f0-b190-e824073f361b.png">
   <img alt="SKR V3.0 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176595824-15d29f69-625e-42f0-b190-e824073f361b.png" width="75%">
 </picture>
 
-Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SKR%203)/BIGTREETECH%20SKR%203-PIN.pdf">SKR V3.0 Pins Diagram</a>
+<p align="center">Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SKR%203)/BIGTREETECH%20SKR%203-PIN.pdf">SKR V3.0 Pins Diagram</a>
 </p>
 
 |                            | Pin Number / Name               |
@@ -90,14 +88,13 @@ Source: <a href="https://github.com/bigtreetech/SKR-3/blob/master/Hardware%20(SK
 
 ## SKR V2.0 (All Versions)
 
-<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176592136-02b4346f-427f-4596-bc73-ee51066042f1.png">
   <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176592067-98bf7dae-95ba-45a8-a558-db0feb1596c5.png">
   <img alt="SKR V2.0 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176592067-98bf7dae-95ba-45a8-a558-db0feb1596c5.png" width="75%">
 </picture>
 
-Source: <a href="https://github.com/bigtreetech/SKR-2/blob/master/Hardware/BIGTREETECH%20SKR%202-Pin.pdf">SKR V2.0 Pins Diagram</a>
+<p align="center">Source: <a href="https://github.com/bigtreetech/SKR-2/blob/master/Hardware/BIGTREETECH%20SKR%202-Pin.pdf">SKR V2.0 Pins Diagram</a>
 </p>
 
 |                            | Pin Number / Name              |
@@ -125,14 +122,13 @@ Source: <a href="https://github.com/bigtreetech/SKR-2/blob/master/Hardware/BIGTR
 
 ## SKR V1.4 (All Versions)
 
-<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176593234-0764e41a-2d23-4677-8af2-6f1f6257e47f.png">
   <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176593182-03e865f9-5aa9-41a4-b2cf-d96f2b560d24.png">
   <img alt="SKR V1.4 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176593182-03e865f9-5aa9-41a4-b2cf-d96f2b560d24.png" width="75%">
 </picture>
 
-Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master/BTT%20SKR%20V1.4/Hardware/BTT%20SKR%20V1.4PIN.pdf">SKR V1.4 Pins Diagram</a>
+<p align="center">Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master/BTT%20SKR%20V1.4/Hardware/BTT%20SKR%20V1.4PIN.pdf">SKR V1.4 Pins Diagram</a>
 </p>
 
 |                       | Pin Number / Name                 |
@@ -159,14 +155,13 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master
 
 ## BTT002 V1.0
 
-<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176593591-b30feceb-e08a-44ca-8e00-269159d62080.png">
   <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176593533-ab2a04e4-4f76-4df6-840b-ff00db7e4bb8.png">
   <img alt="BTT002 V1.0 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176593533-ab2a04e4-4f76-4df6-840b-ff00db7e4bb8.png" width="75%">
 </picture>
 
-Source: <a href="https://github.com/bigtreetech/BTT002-V1.0/blob/master/Hardware/BTT002%20V1.0%20PIN.pdf">BTT002 V1.0 Pins Diagram</a>
+<p align="center">Source: <a href="https://github.com/bigtreetech/BTT002-V1.0/blob/master/Hardware/BTT002%20V1.0%20PIN.pdf">BTT002 V1.0 Pins Diagram</a>
 </p>
 
 |                       | Pin Number / Name           |
@@ -192,14 +187,13 @@ Source: <a href="https://github.com/bigtreetech/BTT002-V1.0/blob/master/Hardware
 
 ## SKR Mini E3 V3.0
 
-<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176596662-08a55042-06f1-4e65-85ba-b04ba76a7b93.png">
   <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176596634-0f406cfe-9f71-4803-b70c-57ad9cdcd6a0.png">
   <img alt="SKR Mini E3 V3.0 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176596634-0f406cfe-9f71-4803-b70c-57ad9cdcd6a0.png" width="75%">
 </picture>
 
-Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/master/hardware/BTT%20SKR%20MINI%20E3%20V3.0/Hardware/BTT%20E3%20SKR%20MINI%20V3.0_PIN.pdf">SKR Mini E3 V3.0 Pins Diagram</a>
+<p align="center">Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/master/hardware/BTT%20SKR%20MINI%20E3%20V3.0/Hardware/BTT%20E3%20SKR%20MINI%20V3.0_PIN.pdf">SKR Mini E3 V3.0 Pins Diagram</a>
 </p>
 
 |                       | Pin Number / Name                    |
@@ -225,14 +219,13 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/mas
 
 ## SKR Mini E3 V3.0.1
 
-<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/191929757-1fd4489f-fd56-4b56-8ce1-bd6a5b32f5ec.png">
   <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/191929706-44bb7faf-7322-412e-84fd-758694731fb7.png">
   <img alt="SKR Mini E3 V3.0 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/191927882-cb9b5fff-ae80-4d57-b367-6406e426de98.png" width="75%">
 </picture>
 
-Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/master/hardware/BTT%20SKR%20MINI%20E3%20V3.0.1/Hardware/BTT%20E3%20SKR%20MINI%20V3.0.1_PIN.pdf">SKR Mini E3 V3.0.1 Pins Diagram</a>
+<p align="center">Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/master/hardware/BTT%20SKR%20MINI%20E3%20V3.0.1/Hardware/BTT%20E3%20SKR%20MINI%20V3.0.1_PIN.pdf">SKR Mini E3 V3.0.1 Pins Diagram</a>
 </p>
 
 |                       | Pin Number / Name                    |
@@ -260,14 +253,13 @@ Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/mas
 
 ## Robin Nano V3.0
 
-<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176692442-cfdc8dcc-c198-435c-a149-14ce07f82296.png">
   <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176692407-24e23f3a-a3d0-404e-9290-4f26f2b44e8a.png">
   <img alt="Robin Nano V3.0 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176692407-24e23f3a-a3d0-404e-9290-4f26f2b44e8a.png" width="75%">
 </picture>
 
-Source: <a href="https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/hardware/MKS%20Robin%20Nano%20V3.0_004/MKS%20Robin%20Nano%20V3.0_004%20PIN.pdf">Robin Nano V3.0 Pins Diagram</a>
+<p align="center">Source: <a href="https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/hardware/MKS%20Robin%20Nano%20V3.0_004/MKS%20Robin%20Nano%20V3.0_004%20PIN.pdf">Robin Nano V3.0 Pins Diagram</a>
 </p>
 
 |                            | Pin Number / Name            |
@@ -295,14 +287,13 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/
 
 ## SGEN_L V2.0
 
-<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176692244-c4b7d7ab-c980-4444-ba3b-86a0a8ea4d09.png">
   <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176692227-9c9687ae-5b32-4b86-91d8-7c259435092a.png">
   <img alt="SGEN_L V2.0 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176692227-9c9687ae-5b32-4b86-91d8-7c259435092a.png" width="75%">
 </picture>
 
-Source: <a href="https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/MKS%20SGEN_L%20V2.0_003/MKS%20SGEN_L%20V2.0_003%20PIN.pdf">SGEN_L V2.0 Pins Diagram</a>
+<p align="center">Source: <a href="https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/MKS%20SGEN_L%20V2.0_003/MKS%20SGEN_L%20V2.0_003%20PIN.pdf">SGEN_L V2.0 Pins Diagram</a>
 </p>
 
 |                            | Pin Number / Name              |
@@ -330,14 +321,13 @@ Source: <a href="https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hard
 
 ## Robin E3 (All Versions)
 
-<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176692128-9026afd4-5b6d-4fc9-9c8a-bc8d60836bf1.png">
   <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176692040-f9b6db4c-0c31-44f4-aa93-10b3de8e2411.png">
   <img alt="Robin E3 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176692040-f9b6db4c-0c31-44f4-aa93-10b3de8e2411.png" width="75%">
 </picture>
 
-Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/MKS%20Robin%20E3%20V1.1_004/MKS%20Robin%20E3%20V1.1_004%20PIN.pdf">Robin E3 Pins Diagram</a>
+<p align="center">Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/MKS%20Robin%20E3%20V1.1_004/MKS%20Robin%20E3%20V1.1_004%20PIN.pdf">Robin E3 Pins Diagram</a>
 </p>
 
 |                       | Pin Number / Name             |
@@ -363,14 +353,13 @@ Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/h
 
 ## Robin E3D (All Versions)
 
-<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176691715-a13e635b-7610-49ee-a28c-97b3e2b235b2.png">
   <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/176691603-a0d969d2-f0ba-47af-80e0-3bcc3fef3fe7.png">
   <img alt="Robin E3D Pins Diagram" src="https://user-images.githubusercontent.com/13375512/176691603-a0d969d2-f0ba-47af-80e0-3bcc3fef3fe7.png" width="75%">
 </picture>
 
-Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/MKS%20Robin%20E3D%20V1.1_003/MKS%20Robin%20E3D%20V1.1_003%20PIN.pdf">Robin E3D Pins Diagram</a>
+<p align="center">Source: <a href="https://github.com/makerbase-mks/MKS-Robin-E3-E3D/blob/master/hardware/MKS%20Robin%20E3D%20V1.1_003/MKS%20Robin%20E3D%20V1.1_003%20PIN.pdf">Robin E3D Pins Diagram</a>
 </p>
 
 |                       | Pin Number / Name             |
