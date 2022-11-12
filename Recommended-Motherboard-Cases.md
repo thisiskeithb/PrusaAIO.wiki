@@ -13,5 +13,5 @@
 |                             | 3D Model                                                                  | Designer |
 | --------------------------- | --------------------------------------------------------------------------| -------- |
 | Robin Nano V3               | TBD                                                                       | TBD      |
-| SGEN\_L V2                  | TBD                                                                       | TBD      |
+| SGEN\_L V2                  | [MKS SGenL V2 Case](https://www.printables.com/model/72292)               | uc3d     |
 | Robin E3/E3D (All Versions) | [Prusa Bear SKR Mini E3 V3 Case](https://www.printables.com/model/177118) | E-leton  |
