@@ -10,7 +10,8 @@
 
 - [24V Mechatronics 1570-G4010L24B-RSR-ND ](https://www.digikey.com/en/products/detail/mechatronics-fan-group/G4010L24B-RSR/11492597)
 
-# 5V Fan Options &mdash; BigTreeTech BTT002 1.0 only
+# 5V Fan Options 
+_BigTreeTech BTT002 1.0 & SKR V3/EZ with DC Mode addon board only_
 
 ## 5V 5015 Fan &mdash; Part Cooling
 
