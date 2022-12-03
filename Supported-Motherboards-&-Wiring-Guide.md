@@ -205,9 +205,9 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 | Bed Thermistor        | `PC4` (THB)                          |
 | Hotend Cooling Fan    | `PC7` (FAN1)                         |
 | Part Cooling Fan      | `PC6` (FAN0)                         |
-| SuperPINDA            | `PC14` (Shared with Z-Probe)         |
-| SuperPINDA 5V         | (5V pin in SPI1)*                    |
-| BLTouch               | `PA1` + `PC14` (Shared with Z-Probe) |
+| SuperPINDA            | `PC14` (Shared with Z-PROBE)         |
+| SuperPINDA 5V         | (Shared with Z-PROBE)*               |
+| BLTouch               | `PA1` + `PC14` (Shared with Z-PROBE) |
 | Filament Runout       | `PC15` (E0-STOP)                     |
 | NeoPixels / RGB       | `PA8` (Neo-PWR1)                     |
 | X Motor               | (XM)                                 |
@@ -237,9 +237,9 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 | Bed Thermistor        | `PC4` (THB)                          |
 | Hotend Cooling Fan    | `PA8` (FAN1)                         |
 | Part Cooling Fan      | `PC9` (FAN0)                         |
-| SuperPINDA            | `PA1` (Shared with Z-Probe)          |
-| SuperPINDA 5V         | (5V pin in SPI1)*                    |
-| BLTouch               | `PA0` + `PA1` (Shared with Z-Probe)  |
+| SuperPINDA            | `PA1` (Shared with Z-PROBE)          |
+| SuperPINDA 5V         | (Shared with Z-PROBE)*               |
+| BLTouch               | `PA0` + `PA1` (Shared with Z-PROBE)  |
 | Filament Runout       | `PC15` (E0-STOP)                     |
 | NeoPixels / RGB       | `PA14` (RGB-PWR1)                    |
 | X Motor               | (XM)                                 |
@@ -269,9 +269,9 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 | Bed Thermistor        | `PC3` (THB)                          |
 | Hotend Cooling Fan    | `PC7` (FAN1)                         |
 | Part Cooling Fan      | `PC6` (FAN0)                         |
-| SuperPINDA            | `PC14` (Shared with Z-Probe)         |
-| SuperPINDA 5V         | (5V pin in SPI1)*                    |
-| BLTouch               | `PA1` + `PC14` (Shared with Z-Probe) |
+| SuperPINDA            | `PC14` (Shared with Z-PROBE)         |
+| SuperPINDA 5V         | (Shared with Z-PROBE)*               |
+| BLTouch               | `PA1` + `PC14` (Shared with Z-PROBE) |
 | Filament Runout       | `PC15` (E0-STOP)                     |
 | NeoPixels / RGB       | `PA8` (NEOPIXEL)                     |
 | X Motor               | (XM)                                 |
@@ -372,7 +372,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 | Hotend Cooling Fan    | N/A (Wire to 24V)             |
 | Part Cooling Fan      | `PA8` (FAN0)                  |
 | SuperPINDA            | `PB1` (Probe)                 |
-| SuperPINDA 5V         | (5V pin in AUX1)*             |
+| SuperPINDA 5V         | (5V pin in Probe)*            |
 | BLTouch               | `PA3` + `PB1` (SERVO + Probe) |
 | Filament Runout       | `PB10` (MT-DET)               |
 | NeoPixels / RGB       | `PA2` (NeoPixel)              |
@@ -404,7 +404,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 | Hotend Cooling Fan    | N/A (Wire to 24V)             |
 | Part Cooling Fan      | `PA8` (FAN0)                  |
 | SuperPINDA            | `PB1` (Probe)                 |
-| SuperPINDA 5V         | (5V pin in AUX1)*             |
+| SuperPINDA 5V         | (5V pin in Probe)*            |
 | BLTouch               | `PA3` + `PB1` (SERVO + Probe) |
 | Filament Runout       | `PB10` (MT-DET)               |
 | NeoPixels / RGB       | `PA2` (NeoPixel)              |
