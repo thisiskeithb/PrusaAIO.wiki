@@ -10,6 +10,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
   * [BTT002 V1.0](#btt002-v10)
   * [SKR Mini E3 V3.0](#skr-mini-e3-v30)
   * [SKR Mini E3 V3.0.1](#skr-mini-e3-v301)
+  * [SKR Mini E3 V2.0](#skr-mini-e3-v20)
 - [Makerbase / MKS](#makerbase--mks)
   * [Robin Nano V3.0](#robin-nano-v30)
   * [SGEN_L V2.0](#sgen_l-v20)
@@ -241,6 +242,38 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 | BLTouch               | `PA0` + `PA1` (Shared with Z-Probe)  |
 | Filament Runout       | `PC15` (E0-STOP)                     |
 | NeoPixels / RGB       | `PA14` (RGB-PWR1)                    |
+| X Motor               | (XM)                                 |
+| Y Motor               | (YM)                                 |
+| Z1 Motor              | (ZAM)                                |
+| Z2 Motor              | (ZBM)                                |
+| Extruder Motor        | (EM)                                 |
+
+*\* Note: SuperPINDA 5V source can be any available/unused 5V pin*
+
+## SKR Mini E3 V2.0
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/205416772-aecf0b70-aa2d-43aa-aeaf-52a12203d3b6.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/205416780-9d802730-e00e-49c0-95fb-28af2e86d413.png">
+  <img alt="SKR Mini E3 V3.0 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/205416780-9d802730-e00e-49c0-95fb-28af2e86d413.png" width="75%">
+</picture>
+
+<p align="center">Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/master/hardware/BTT%20SKR%20MINI%20E3%20V2.0/Hardware/BTT%20SKR%20MINI%20E3%20V2.0-PIN.pdf">SKR Mini E3 V2.0 Pins Diagram</a>
+</p>
+
+|                       | Pin Number / Name                    |
+|-----------------------|--------------------------------------|
+| Hotend Heater         | `PC8` (E0)                           |
+| Bed Heater            | `PC9` (HB)                           |
+| Hotend Thermistor     | `PA0` (TH0)                          |
+| Bed Thermistor        | `PC3` (THB)                          |
+| Hotend Cooling Fan    | `PC7` (FAN1)                         |
+| Part Cooling Fan      | `PC6` (FAN0)                         |
+| SuperPINDA            | `PC14` (Shared with Z-Probe)         |
+| SuperPINDA 5V         | (5V pin in SPI1)*                    |
+| BLTouch               | `PA1` + `PC14` (Shared with Z-Probe) |
+| Filament Runout       | `PC15` (E0-STOP)                     |
+| NeoPixels / RGB       | `PA8` (NEOPIXEL)                     |
 | X Motor               | (XM)                                 |
 | Y Motor               | (YM)                                 |
 | Z1 Motor              | (ZAM)                                |
