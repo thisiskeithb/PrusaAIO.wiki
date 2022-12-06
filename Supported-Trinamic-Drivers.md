@@ -1,4 +1,6 @@
-Supported drivers include TMC2209s, TMC5160s, and TMC2130s. If your motherboard supports five drivers, you'll need all five drivers installed.
+Supported drivers include TMC2209s/TMC2226s, TMC5160s, or TMC2130s.
+
+If your motherboard supports five drivers, populate all five driver slots since [`G34 - Z Steppers Auto-Alignment`](https://marlinfw.org/docs/gcode/G034-zsaa.html) is enabled by default.
 
 # BigTreeTech
 
