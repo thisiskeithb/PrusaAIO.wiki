@@ -8,7 +8,9 @@ If your motherboard supports five drivers, populate all five driver slots since 
 - [TMC5160](https://www.aliexpress.com/item/2255800062927713.html?pdp_ext_f=%7B"sku_id":"10000001008403858"%7D)
 - [TMC2130](https://www.aliexpress.com/item/2255800062927713.html?pdp_ext_f=%7B"sku_id":"10000001008403856"%7D)
 
-## EZ Drivers (SKR 3 EZ Only)
+## EZ Drivers
+
+_SKR 3 EZ Only_
 
 - [EZ2209](https://www.aliexpress.com/item/3256804109442821.html?pdp_ext_f=%7B"sku_id":"12000028684905972"%7D)
 - [EZ5160](https://www.aliexpress.com/item/3256804109442821.html?pdp_ext_f=%7B"sku_id":"12000028684905977"%7D)
