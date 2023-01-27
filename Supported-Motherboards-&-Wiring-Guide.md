@@ -53,6 +53,8 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2, & E or homing and filament runout will not work correctly.
+
 ## SKR V3.0
 
 <picture>
@@ -86,6 +88,8 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 | Extruder Motor             | (E0M)                           |
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
+
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2, & E or homing and filament runout will not work correctly.
 
 ## SKR V2.0 (All Versions)
 
@@ -121,6 +125,8 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2, & E or homing and filament runout will not work correctly.
+
 ## SKR V1.4 (All Versions)
 
 <picture>
@@ -154,6 +160,8 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
+Driver DIAG pins must be cut or desoldered from Z, Z2, and E drivers or homing and filament runout will not work correctly.
+
 ## BTT002 V1.0
 
 <picture>
@@ -185,6 +193,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 | Z2 Motor              | (ZBM)                       |
 | Extruder Motor        | (EM)                        |
 
+Driver DIAG pins must be cut or desoldered from Z and E drivers or homing and filament runout will not work correctly.
 
 ## SKR Mini E3 V3.0
 
@@ -218,6 +227,8 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: SuperPINDA 5V source can be any available/unused 5V pin*
 
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
+
 ## SKR Mini E3 V3.0.1
 
 <picture>
@@ -250,6 +261,8 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: SuperPINDA 5V source can be any available/unused 5V pin*
 
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
+
 ## SKR Mini E3 V2.0
 
 <picture>
@@ -281,6 +294,8 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 | Extruder Motor        | (EM)                                 |
 
 *\* Note: SuperPINDA 5V source can be any available/unused 5V pin*
+
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
 
 # Makerbase / MKS
 
@@ -318,6 +333,8 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2, & E or homing and filament runout will not work correctly.
+
 ## SGEN_L V2.0
 
 <picture>
@@ -352,6 +369,8 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2, & E or homing and filament runout will not work correctly.
+
 ## Robin E3 (All Versions)
 
 <picture>
@@ -384,6 +403,8 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: SuperPINDA 5V source can be any available/unused 5V pin*
 
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
+
 ## Robin E3D (All Versions)
 
 <picture>
@@ -415,3 +436,5 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 | Extruder Motor        | (E)                           |
 
 *\* Note: SuperPINDA 5V source can be any available/unused 5V pin*
+
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
