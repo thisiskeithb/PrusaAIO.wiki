@@ -2,6 +2,8 @@
 
 ## 1.8° Stepper Motors
 - Stock 1.8° Extruder
+- [LDO 1.8° Cooler - LDO-42STH40-1004ASR](https://www.printedsolid.com/products/ldo-nema-17-motor-cooler-ldo-42sth40-1004asr)
+- [LDO 1.8° Cool Power QLINK - LDO-42STH40-1004ASC](https://www.printedsolid.com/products/ldo-nema-17-motor-cool-power-qlink-ldo-42sth40-1004asc)
 - Bondtech 1.8° (included with Bondtech BMG Upgrade)
 
 ## 0.9° Stepper Motors
