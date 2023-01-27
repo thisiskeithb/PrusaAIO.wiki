@@ -53,7 +53,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2, & E or homing and filament runout will not work correctly.
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
 
 ## SKR V3.0
 
@@ -89,7 +89,7 @@ Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2, & E 
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2, & E or homing and filament runout will not work correctly.
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
 
 ## SKR V2.0 (All Versions)
 
@@ -125,7 +125,7 @@ Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2, & E 
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2, & E or homing and filament runout will not work correctly.
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
 
 ## SKR V1.4 (All Versions)
 
@@ -160,7 +160,7 @@ Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2, & E 
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-Driver DIAG pins must be cut or desoldered from Z, Z2, and E drivers or homing and filament runout will not work correctly.
+Driver DIAG pins must be cut or desoldered from Z, Z2 (E1), and E0 drivers or homing and filament runout will not work correctly.
 
 ## BTT002 V1.0
 
@@ -333,7 +333,7 @@ Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or ho
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2, & E or homing and filament runout will not work correctly.
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
 
 ## SGEN_L V2.0
 
@@ -369,7 +369,7 @@ Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2, & E 
 
 *\* Note: PINDA 5V source can be any available/unused 5V pin*
 
-Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2, & E or homing and filament runout will not work correctly.
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
 
 ## Robin E3 (All Versions)
 
