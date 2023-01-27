@@ -1,7 +1,7 @@
 # Extruder
 
 ## 1.8° Stepper Motors
-- Stock 1.8° Extruder
+- Stock Prusa 1.8° Extruder
 - [LDO 1.8° Cooler - LDO-42STH40-1004ASR](https://www.printedsolid.com/products/ldo-nema-17-motor-cooler-ldo-42sth40-1004asr)
 - [LDO 1.8° Cool Power QLINK - LDO-42STH40-1004ASC](https://www.printedsolid.com/products/ldo-nema-17-motor-cool-power-qlink-ldo-42sth40-1004asc)
 - Bondtech 1.8° (included with Bondtech BMG Upgrade)
@@ -15,7 +15,7 @@
 # X/Y Axis
 
 ## 1.8° Stepper Motors
-- Stock 1.8° X/Y
+- Stock Prusa 1.8° X/Y
 
 ## 0.9° Stepper Motors
 - [LDO 0.9° Stepper - LDO-42STH40-1684MAC aka LDO-42STH38-1684MAC](https://www.printedsolid.com/products/ldo-nema-17-motor-power-ldo-42sth40-1684)
@@ -25,4 +25,4 @@
 # Z Axis
 
 ## 1.8° Stepper Motors
-- Stock 1.8° Z
+- Stock Prusa 1.8° Z
