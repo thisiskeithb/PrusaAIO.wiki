@@ -215,7 +215,7 @@ Driver DIAG pins must be cut or desoldered from Z and E drivers or homing and fi
 | Hotend Cooling Fan    | `PC7` (FAN1)                         |
 | Part Cooling Fan      | `PC6` (FAN0)                         |
 | SuperPINDA            | `PC14` (Shared with Z-PROBE)         |
-| SuperPINDA 5V         | (Shared with Z-PROBE)*               |
+| SuperPINDA 5V         | (Shared with Z-PROBE)                |
 | BLTouch               | `PA1` + `PC14` (Shared with Z-PROBE) |
 | Filament Runout       | `PC15` (E0-STOP)                     |
 | NeoPixels / RGB       | `PA8` (Neo-PWR1)                     |
@@ -224,8 +224,6 @@ Driver DIAG pins must be cut or desoldered from Z and E drivers or homing and fi
 | Z1 Motor              | (ZAM)                                |
 | Z2 Motor              | (ZBM)                                |
 | Extruder Motor        | (EM)                                 |
-
-*\* Note: SuperPINDA 5V source can be any available/unused 5V pin*
 
 Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
 
@@ -249,7 +247,7 @@ Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or ho
 | Hotend Cooling Fan    | `PA8` (FAN1)                         |
 | Part Cooling Fan      | `PC9` (FAN0)                         |
 | SuperPINDA            | `PA1` (Shared with Z-PROBE)          |
-| SuperPINDA 5V         | (Shared with Z-PROBE)*               |
+| SuperPINDA 5V         | (Shared with Z-PROBE)                |
 | BLTouch               | `PA0` + `PA1` (Shared with Z-PROBE)  |
 | Filament Runout       | `PC15` (E0-STOP)                     |
 | NeoPixels / RGB       | `PA14` (RGB-PWR1)                    |
@@ -258,8 +256,6 @@ Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or ho
 | Z1 Motor              | (ZAM)                                |
 | Z2 Motor              | (ZBM)                                |
 | Extruder Motor        | (EM)                                 |
-
-*\* Note: SuperPINDA 5V source can be any available/unused 5V pin*
 
 Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
 
@@ -283,7 +279,7 @@ Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or ho
 | Hotend Cooling Fan    | `PC7` (FAN1)                         |
 | Part Cooling Fan      | `PC6` (FAN0)                         |
 | SuperPINDA            | `PC14` (Shared with Z-PROBE)         |
-| SuperPINDA 5V         | (Shared with Z-PROBE)*               |
+| SuperPINDA 5V         | (Shared with Z-PROBE)                |
 | BLTouch               | `PA1` + `PC14` (Shared with Z-PROBE) |
 | Filament Runout       | `PC15` (E0-STOP)                     |
 | NeoPixels / RGB       | `PA8` (NEOPIXEL)                     |
@@ -292,8 +288,6 @@ Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or ho
 | Z1 Motor              | (ZAM)                                |
 | Z2 Motor              | (ZBM)                                |
 | Extruder Motor        | (EM)                                 |
-
-*\* Note: SuperPINDA 5V source can be any available/unused 5V pin*
 
 Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
 
