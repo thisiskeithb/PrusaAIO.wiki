@@ -12,7 +12,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
   * [SKR Mini E3 V3.0.1](#skr-mini-e3-v301)
   * [SKR Mini E3 V2.0](#skr-mini-e3-v20)
 - [Makerbase / MKS](#makerbase--mks)
-  * [Robin Nano V3.0](#robin-nano-v30)
+  * [Robin Nano V3 (All Versions)](#robin-nano-v3-all-versions)
   * [SGEN_L V2.0](#sgen_l-v20)
   * [Robin E3 (All Versions)](#robin-e3-all-versions)
   * [Robin E3D (All Versions)](#robin-e3d-all-versions)
@@ -293,7 +293,7 @@ Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or ho
 
 # Makerbase / MKS
 
-## Robin Nano V3.0
+## Robin Nano V3 (All Versions)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/176692442-cfdc8dcc-c198-435c-a149-14ce07f82296.png">
