@@ -206,24 +206,25 @@ Driver DIAG pins must be cut or desoldered from Z and E drivers or homing and fi
 <p align="center">Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/master/hardware/BTT%20SKR%20MINI%20E3%20V3.0/Hardware/BTT%20E3%20SKR%20MINI%20V3.0_PIN.pdf">SKR Mini E3 V3.0 Pins Diagram</a>
 </p>
 
-|                       | Pin Number / Name                    |
-|-----------------------|--------------------------------------|
-| Hotend Heater         | `PC8` (E0)                           |
-| Bed Heater            | `PC9` (HB)                           |
-| Hotend Thermistor     | `PA0` (TH0)                          |
-| Bed Thermistor        | `PC4` (THB)                          |
-| Hotend Cooling Fan    | `PC7` (FAN1)                         |
-| Part Cooling Fan      | `PC6` (FAN0)                         |
-| SuperPINDA            | `PC14` (Shared with Z-PROBE)         |
-| SuperPINDA 5V         | (Shared with Z-PROBE)                |
-| BLTouch               | `PA1` + `PC14` (Shared with Z-PROBE) |
-| Filament Runout       | `PC15` (E0-STOP)                     |
-| NeoPixels / RGB       | `PA8` (Neo-PWR1)                     |
-| X Motor               | (XM)                                 |
-| Y Motor               | (YM)                                 |
-| Z1 Motor              | (ZAM)                                |
-| Z2 Motor              | (ZBM)                                |
-| Extruder Motor        | (EM)                                 |
+|                            | Pin Number / Name                    |
+|----------------------------|--------------------------------------|
+| Hotend Heater              | `PC8` (E0)                           |
+| Bed Heater                 | `PC9` (HB)                           |
+| Hotend Thermistor          | `PA0` (TH0)                          |
+| Bed Thermistor             | `PC4` (THB)                          |
+| Hotend Cooling Fan         | `PC7` (FAN1)                         |
+| Part Cooling Fan           | `PC6` (FAN0)                         |
+| Motherboard Fan (Optional) | `PB15` (FAN2)                        |
+| SuperPINDA                 | `PC14` (Shared with Z-PROBE)         |
+| SuperPINDA 5V              | (Shared with Z-PROBE)                |
+| BLTouch                    | `PA1` + `PC14` (Shared with Z-PROBE) |
+| Filament Runout            | `PC15` (E0-STOP)                     |
+| NeoPixels / RGB            | `PA8` (Neo-PWR1)                     |
+| X Motor                    | (XM)                                 |
+| Y Motor                    | (YM)                                 |
+| Z1 Motor                   | (ZAM)                                |
+| Z2 Motor                   | (ZBM)                                |
+| Extruder Motor             | (EM)                                 |
 
 Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
 
@@ -238,24 +239,25 @@ Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or ho
 <p align="center">Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/blob/master/hardware/BTT%20SKR%20MINI%20E3%20V3.0.1/Hardware/BTT%20E3%20SKR%20MINI%20V3.0.1_PIN.pdf">SKR Mini E3 V3.0.1 Pins Diagram</a>
 </p>
 
-|                       | Pin Number / Name                    |
-|-----------------------|--------------------------------------|
-| Hotend Heater         | `PA15` (E0)                          |
-| Bed Heater            | `PB3` (HB)                           |
-| Hotend Thermistor     | `PC5` (TH0)                          |
-| Bed Thermistor        | `PC4` (THB)                          |
-| Hotend Cooling Fan    | `PA8` (FAN1)                         |
-| Part Cooling Fan      | `PC9` (FAN0)                         |
-| SuperPINDA            | `PA1` (Shared with Z-PROBE)          |
-| SuperPINDA 5V         | (Shared with Z-PROBE)                |
-| BLTouch               | `PA0` + `PA1` (Shared with Z-PROBE)  |
-| Filament Runout       | `PC15` (E0-STOP)                     |
-| NeoPixels / RGB       | `PA14` (RGB-PWR1)                    |
-| X Motor               | (XM)                                 |
-| Y Motor               | (YM)                                 |
-| Z1 Motor              | (ZAM)                                |
-| Z2 Motor              | (ZBM)                                |
-| Extruder Motor        | (EM)                                 |
+|                            | Pin Number / Name                    |
+|----------------------------|--------------------------------------|
+| Hotend Heater              | `PA15` (E0)                          |
+| Bed Heater                 | `PB3` (HB)                           |
+| Hotend Thermistor          | `PC5` (TH0)                          |
+| Bed Thermistor             | `PC4` (THB)                          |
+| Hotend Cooling Fan         | `PA8` (FAN1)                         |
+| Part Cooling Fan           | `PC9` (FAN0)                         |
+| Motherboard Fan (Optional) | `PC8` (FAN2)                         |
+| SuperPINDA                 | `PA1` (Shared with Z-PROBE)          |
+| SuperPINDA 5V              | (Shared with Z-PROBE)                |
+| BLTouch                    | `PA0` + `PA1` (Shared with Z-PROBE)  |
+| Filament Runout            | `PC15` (E0-STOP)                     |
+| NeoPixels / RGB            | `PA14` (RGB-PWR1)                    |
+| X Motor                    | (XM)                                 |
+| Y Motor                    | (YM)                                 |
+| Z1 Motor                   | (ZAM)                                |
+| Z2 Motor                   | (ZBM)                                |
+| Extruder Motor             | (EM)                                 |
 
 Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
 
