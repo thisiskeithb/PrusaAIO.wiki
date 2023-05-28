@@ -19,7 +19,7 @@
 
 <img src="https://user-images.githubusercontent.com/13375512/193587650-ff6008ce-dbd8-464d-aa3d-177eaf22d757.png" width ="50%">
 
-[Clean OLED cover for Prusa i3 MK3/S/S+](https://www.printables.com/model/239899) with [Prusa Bear LCD supports](https://github.com/gregsaun/prusa_i3_bear_upgrade/tree/master/optional_parts/lcd_cover) by Martin & Grégoire Saunier
+[Clean OLED cover for Prusa i3 MK3/S/S+](https://www.printables.com/model/239899) by Martin with [Prusa Bear LCD supports](https://github.com/gregsaun/prusa_i3_bear_upgrade/tree/master/optional_parts/lcd_cover) by Grégoire Saunier
 
 # BigTreeTech Dual Mode TFT (TFT35 V3.0)
 
