@@ -12,6 +12,6 @@
 
 |                             | 3D Model                                                                  | Designer |
 | --------------------------- | --------------------------------------------------------------------------| -------- |
-| Robin Nano V3               | TBD                                                                       | TBD      |
+| Robin Nano V3               | [MKS Robin Nano V3 Case for Bear Upgrade](https://www.printables.com/model/418936)                                                                     | glebchek      |
 | SGEN\_L V2                  | [MKS SGenL V2 Case](https://www.printables.com/model/72292)               | uc3d     |
 | Robin E3/E3D (All Versions) | [BTT SKR Mini E3 v3 Case for Full Bear](https://www.printables.com/model/533337) | MakerMarket  |
