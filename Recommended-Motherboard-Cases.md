@@ -6,7 +6,7 @@
 | SKR V2.0 (All Versions)       | [Universal SKR V2.0 Box](https://www.thingiverse.com/thing:4178177)       | Juan Puchol |
 | SKR 1.4 (All Versions)        | [Universal SKR V1.4 Box](https://www.thingiverse.com/thing:4178177)       | Juan Puchol |
 | BTT002                        | [Universal BTT002 Box](https://www.thingiverse.com/thing:4231370)         | Juan Puchol |
-| SKR Mini E3 V3 (All Versions) | [Prusa Bear SKR Mini E3 V3 Case](https://www.printables.com/model/177118) | E-leton     |
+| SKR Mini E3 V3 (All Versions) | [BTT SKR Mini E3 v3 Case for Full Bear](https://www.printables.com/model/533337) | MakerMarket     |
 
 # Makerbase / MKS
 
@@ -14,4 +14,4 @@
 | --------------------------- | --------------------------------------------------------------------------| -------- |
 | Robin Nano V3               | TBD                                                                       | TBD      |
 | SGEN\_L V2                  | [MKS SGenL V2 Case](https://www.printables.com/model/72292)               | uc3d     |
-| Robin E3/E3D (All Versions) | [Prusa Bear SKR Mini E3 V3 Case](https://www.printables.com/model/177118) | E-leton  |
+| Robin E3/E3D (All Versions) | [BTT SKR Mini E3 v3 Case for Full Bear](https://www.printables.com/model/533337) | MakerMarket  |
