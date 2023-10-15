@@ -13,6 +13,7 @@ To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://
   * [SKR Mini E3 V2.0](#skr-mini-e3-v20)
 - [Makerbase / MKS](#makerbase--mks)
   * [Robin Nano V3 (All Versions)](#robin-nano-v3-all-versions)
+  * [Eagle V1.0](#eagle-v10)
   * [SGEN_L V2.0](#sgen_l-v20)
   * [Robin E3 (All Versions)](#robin-e3-all-versions)
   * [Robin E3D (All Versions)](#robin-e3d-all-versions)
@@ -304,6 +305,42 @@ Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or ho
 </picture>
 
 <p align="center">Source: <a href="https://github.com/makerbase-mks/MKS-Robin-Nano-V3.X/blob/main/hardware/MKS%20Robin%20Nano%20V3.0_004/MKS%20Robin%20Nano%20V3.0_004%20PIN.pdf">Robin Nano V3.0 Pins Diagram</a>
+</p>
+
+|                            | Pin Number / Name            |
+|----------------------------|------------------------------|
+| Hotend Heater              | `PE5` (HE0)                  |
+| Bed Heater                 | `PA0` (BED)                  |
+| Hotend Thermistor          | `PC1` (TH0)                  |
+| Bed Thermistor             | `PC0` (TB1)                  |
+| Hotend Cooling Fan         | `PB1` (FAN2)                 |
+| Part Cooling Fan           | `PC14` (FAN1)                |
+| Motherboard Fan (Optional) | `PB0` (HE1)                  |
+| PINDA V2 / SuperPINDA      | `PC8` (Z-)                   |
+| PINDA V2 Thermistor        | `PA2` (TH1)                  |
+| PINDA 5V                   | (5V pin in Z- or Z+)*        |
+| BLTouch                    | `PA8` + `PC8` (BLTouch + Z-) |
+| Filament Runout            | `PA4` (MT\_DET1)             |
+| NeoPixels / RGB            | N/A                          |
+| X Motor                    | (X)                          |
+| Y Motor                    | (Y)                          |
+| Z1 Motor                   | (Z1)                         |
+| Z2 Motor                   | (E1)                         |
+| Extruder Motor             | (E0)                         |
+
+*\* Note: PINDA 5V source can be any available/unused 5V pin*
+
+Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+
+## Eagle V1.0
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/13375512/275348476-7228cc25-5fd5-43e8-9606-cc7adc352a91.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/13375512/275348502-198916cf-e800-42e1-b83f-066bf48f1752.png">
+  <img alt="Eagle V1.0 Pins Diagram" src="https://user-images.githubusercontent.com/13375512/275348502-198916cf-e800-42e1-b83f-066bf48f1752.png" width="75%">
+</picture>
+
+<p align="center">Source: <a href="https://github.com/makerbase-mks/MKS-EAGLE/blob/main/hardware/MKS%20Eagle%20V1.0_001/MKS%20Eagle%20V1.0_001%20PIN.pdf">Eagle V1.0 Pins Diagram</a>
 </p>
 
 |                            | Pin Number / Name            |
