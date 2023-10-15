@@ -310,7 +310,7 @@ Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or ho
 |                            | Pin Number / Name            |
 |----------------------------|------------------------------|
 | Hotend Heater              | `PE5` (HE0)                  |
-| Bed Heater                 | `PA0` (BED)                  |
+| Bed Heater                 | `PA0` (H-BED)                |
 | Hotend Thermistor          | `PC1` (TH0)                  |
 | Bed Thermistor             | `PC0` (TB1)                  |
 | Hotend Cooling Fan         | `PB1` (FAN2)                 |
@@ -346,7 +346,7 @@ Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1),
 |                            | Pin Number / Name            |
 |----------------------------|------------------------------|
 | Hotend Heater              | `PE5` (HE0)                  |
-| Bed Heater                 | `PA0` (BED)                  |
+| Bed Heater                 | `PA0` (H-BED)                |
 | Hotend Thermistor          | `PC1` (TH0)                  |
 | Bed Thermistor             | `PC0` (TB1)                  |
 | Hotend Cooling Fan         | `PB1` (FAN2)                 |
