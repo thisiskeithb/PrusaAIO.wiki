@@ -324,13 +324,13 @@
 |----------------------------|------------------------------|
 | Hotend Heater              | `PE5` (HE0)                  |
 | Bed Heater                 | `PA0` (H-BED)                |
-| Hotend Thermistor          | `PC1` (TH0)                  |
+| Hotend Thermistor          | `PC1` (TH1)                  |
 | Bed Thermistor             | `PC0` (TB1)                  |
 | Hotend Cooling Fan         | `PB1` (FAN2)                 |
 | Part Cooling Fan           | `PC14` (FAN1)                |
 | Motherboard Fan (Optional) | `PB0` (HE1)                  |
 | PINDA V2 / SuperPINDA      | `PC8` (Z-)                   |
-| PINDA V2 Thermistor        | `PA2` (TH1)                  |
+| PINDA V2 Thermistor        | `PA2` (TH2)                  |
 | PINDA 5V                   | (5V pin in Z- or Z+)*        |
 | BLTouch                    | `PA8` + `PC8` (BLTouch + Z-) |
 | Filament Runout            | `PA4` (MT\_DET1)             |
@@ -362,13 +362,13 @@
 |----------------------------|------------------------------|
 | Hotend Heater              | `PE5` (HE0)                  |
 | Bed Heater                 | `PA0` (H-BED)                |
-| Hotend Thermistor          | `PC1` (TH0)                  |
+| Hotend Thermistor          | `PC1` (TH1)                  |
 | Bed Thermistor             | `PC0` (TB1)                  |
 | Hotend Cooling Fan         | `PB1` (FAN2)                 |
 | Part Cooling Fan           | `PC14` (FAN1)                |
 | Motherboard Fan (Optional) | `PB0` (HE1)                  |
 | PINDA V2 / SuperPINDA      | `PC8` (Z-)                   |
-| PINDA V2 Thermistor        | `PA2` (TH1)                  |
+| PINDA V2 Thermistor        | `PA2` (TH2)                  |
 | PINDA 5V                   | (5V pin in Z- or Z+)*        |
 | BLTouch                    | `PA8` + `PC8` (BLTouch + Z-) |
 | Filament Runout            | `PA4` (MT\_DET1)             |
