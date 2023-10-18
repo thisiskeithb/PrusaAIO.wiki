@@ -325,7 +325,7 @@
 | Hotend Heater              | `PE5` (HE0)                  |
 | Bed Heater                 | `PA0` (H-BED)                |
 | Hotend Thermistor          | `PC1` (TH1)                  |
-| Bed Thermistor             | `PC0` (TB1)                  |
+| Bed Thermistor             | `PC0` (TB)                   |
 | Hotend Cooling Fan         | `PB1` (FAN2)                 |
 | Part Cooling Fan           | `PC14` (FAN1)                |
 | Motherboard Fan (Optional) | `PB0` (HE1)                  |
@@ -363,7 +363,7 @@
 | Hotend Heater              | `PE5` (HE0)                  |
 | Bed Heater                 | `PA0` (H-BED)                |
 | Hotend Thermistor          | `PC1` (TH1)                  |
-| Bed Thermistor             | `PC0` (TB1)                  |
+| Bed Thermistor             | `PC0` (TB)                   |
 | Hotend Cooling Fan         | `PB1` (FAN2)                 |
 | Part Cooling Fan           | `PC14` (FAN1)                |
 | Motherboard Fan (Optional) | `PB0` (HE1)                  |
