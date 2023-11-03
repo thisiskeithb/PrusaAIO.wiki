@@ -24,4 +24,4 @@ For boards with only four drivers, [`G34 - Mechanical Gantry Calibration`](https
 # Makerbase / MKS
  
 - [TMC2209](https://www.aliexpress.com/item/2251832856825335.html?pdp_ext_f=%7B"sku_id":"12000018821459611"%7D)
-- [TMC2226](https://www.aliexpress.com/item/1005002669282600.html)
+- [TMC2226](https://www.aliexpress.com/item/3256802482967848.html?pdp_ext_f=%7B"sku_id":"12000021634570883"%7D)
