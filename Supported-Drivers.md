@@ -2,8 +2,8 @@ Supported drivers include TMC2209s, TMC2226s, TMC5160s, or TMC2130s.
 
 > [!IMPORTANT]  
 > If your motherboard supports five drivers, populate all five driver slots since [`G34 - Z Steppers Auto-Alignment`](https://marlinfw.org/docs/gcode/G034-zsaa.html) is enabled by default and will tram your X gantry to the bed using a probe.
-
-For boards with only four drivers, [`G34 - Mechanical Gantry Calibration`](https://marlinfw.org/docs/gcode/G034-mgc.html) is used instead and will run the X gantry to the top of Z travel like a stock Prusa.
+> 
+> For boards with only four drivers, [`G34 - Mechanical Gantry Calibration`](https://marlinfw.org/docs/gcode/G034-mgc.html) is used instead and will run the X gantry to the top of Z travel like a stock Prusa.
 
 # BigTreeTech
 
