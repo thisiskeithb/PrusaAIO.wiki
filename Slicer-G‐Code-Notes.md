@@ -53,6 +53,7 @@ M190 S[first_layer_bed_temperature] ; wait for bed temp
 G28 ; home all
 G29 L1 ; load mesh from slot 1
 G29 J ; 3 point alignment
+G29 A ; activate UBL
 G1 X0 Z0.6 Y-3.0 F1000.0 ; go outside print area for intro line
 M104 S[first_layer_temperature] ; set hotend temp
 M109 S[first_layer_temperature] ; wait for hotend temp
@@ -97,6 +98,7 @@ M190 S{material_bed_temperature_layer_0} ; wait for bed temp
 G28 ; home all
 G29 L1 ; load mesh from slot 1
 G29 J ; 3 point alignment
+G29 A ; activate UBL
 G1 X0 Z0.6 Y-3.0 F1000.0 ; go outside print area
 M104 S{material_print_temperature_layer_0} ; set hotend temp
 M109 S{material_print_temperature_layer_0} ; wait for hotend temp
@@ -141,6 +143,7 @@ M190 S{temperature_heatbed} ; wait for bed temp
 G28 ; home all
 G29 L1 ; load mesh from slot 1
 G29 J ; 3 point alignment
+G29 A ; activate UBL
 G1 X0 Z0.6 Y-3.0 F1000.0 ; go outside print area
 M104 S{temperature_extruder1} ; set hotend temp
 M109 S{temperature_extruder1} ; wait for hotend temp
@@ -185,6 +188,7 @@ M190 S[bed0_temperature] ; wait for bed temp
 G28 ; home all
 G29 L1 ; load mesh from slot 1
 G29 J ; 3 point alignment
+G29 A ; activate UBL
 G1 X0 Z0.6 Y-3.0 F1000.0 ; go outside print area
 M104 S[extruder0_temperature] T0 ; set hotend temp
 M109 S[extruder0_temperature] T0 ; wait for hotend temp
