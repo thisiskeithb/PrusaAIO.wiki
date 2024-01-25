@@ -1,3 +1,6 @@
+> [!NOTE]
+> Fan wires will need to be extended if they too short or ship unterminated. 24 AWG silicone or PTFE stranded wire is recommended.
+
 # 24V Fan Options
 
 ## 24V 5015 Fan &mdash; Part Cooling
@@ -8,7 +11,23 @@
 
 ## 24V 4010 Fan &mdash; Hotend
 
-- [24V Mechatronics 1570-G4010L24B-RSR-ND ](https://www.digikey.com/en/products/detail/mechatronics-fan-group/G4010L24B-RSR/11492597)
+- [24V Mechatronics G4010L24B-RSR](https://www.digikey.com/en/products/detail/mechatronics-fan-group/G4010L24B-RSR/11492597)
+
+# 12V Fan Options
+
+> [!IMPORTANT]  
+> MK2.5S Only
+
+## 12V 5015 Fan &mdash; Part Cooling
+
+- 12V Stock Prusa MK2.5S 5015
+- [12V Mechatronics B5015E12B-BSR](https://www.digikey.com/en/products/detail/mechatronics-fan-group/B5015E12B-BSR/5209730)
+- [12V SoundOriginal](https://www.amazon.com/dp/B07DQB8BCZ)
+
+## 12V 4010 Fan &mdash; Hotend
+
+- [12V Mechatronics G4010L12B-RSR](https://www.digikey.com/en/products/detail/mechatronics-fan-group/G4010L12B-RSR/5424878)
+- [12V SoundOriginal](https://www.amazon.com/dp/B0773MW3X7)
 
 # 5V Fan Options 
 > [!IMPORTANT]  
