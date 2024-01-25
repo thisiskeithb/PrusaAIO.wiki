@@ -1,5 +1,8 @@
-> [!NOTE]  
+> [!NOTE]
 > To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://www.printedsolid.com/products/skr-extend-cable-kit) which converts Prusa's wiring to JST connectors (not needed for BTT002).
+
+> [!IMPORTANT]
+> Prusa MK2.5S users must swap to 12V hotend cooling fan (4010) since the stock fan is 5V. Stock parts cooling fan (5015) is 12V, so that should work without an issue.
 
 # Table of Contents
 
@@ -53,11 +56,13 @@
 | Z2 Motor                   | (E1M)                           |
 | Extruder Motor             | (E0M)                           |
 
-> [!NOTE]  
+> [!NOTE]
 > \* PINDA 5V source can be any available/unused 5V pin
 
-> [!IMPORTANT]  
-> Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+> [!IMPORTANT]
+> Prusa MK3/S/+: Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+>
+> Prusa MK2.5S: Motherboard DIAG jumpers must be removed for X, Y, Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
 
 ## SKR V3.0
 
@@ -91,11 +96,13 @@
 | Z2 Motor                   | (E1M)                           |
 | Extruder Motor             | (E0M)                           |
 
-> [!NOTE]  
+> [!NOTE]
 > \* PINDA 5V source can be any available/unused 5V pin
 
-> [!IMPORTANT]  
-> Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+> [!IMPORTANT]
+> Prusa MK3/S/+: Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+>
+> Prusa MK2.5S: Motherboard DIAG jumpers must be removed for X, Y, Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
 
 ## SKR V2.0 (All Versions)
 
@@ -129,11 +136,13 @@
 | Z2 Motor                   | (E1M)                          |
 | Extruder Motor             | (E0M)                          |
 
-> [!NOTE]  
+> [!NOTE]
 > \* PINDA 5V source can be any available/unused 5V pin
 
-> [!IMPORTANT]  
-> Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+> [!IMPORTANT]
+> Prusa MK3/S/+: Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+>
+> Prusa MK2.5S: Motherboard DIAG jumpers must be removed for X, Y, Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
 
 ## SKR V1.4 (All Versions)
 
@@ -166,11 +175,13 @@
 | Z2 Motor              | (E1M)                             |
 | Extruder Motor        | (E0M)                             |
 
-> [!NOTE]  
+> [!NOTE]
 > \* PINDA 5V source can be any available/unused 5V pin
 
-> [!IMPORTANT]  
-> Driver DIAG pins must be cut or desoldered from Z, Z2 (E1), and E0 drivers or homing and filament runout will not work correctly.
+> [!IMPORTANT]
+> Prusa MK3/S/+: Driver DIAG pins must be cut or desoldered from Z, Z2 (E1), & E0 drivers or homing and filament runout will not work correctly.
+>
+> Prusa MK2.5S: Driver DIAG pins must be cut or desoldered from X, Y, Z, Z2 (E1), & E0 drivers or homing and filament runout will not work correctly.
 
 ## BTT002 V1.0
 
@@ -203,8 +214,10 @@
 | Z2 Motor              | (ZBM)                       |
 | Extruder Motor        | (EM)                        |
 
-> [!IMPORTANT]  
-> Driver DIAG pins must be cut or desoldered from Z and E drivers or homing and filament runout will not work correctly.
+> [!IMPORTANT]
+> Prusa MK3/S/+: Driver DIAG pins must be cut or desoldered from Z & E drivers or homing and filament runout will not work correctly.
+>
+> Prusa MK2.5S: Driver DIAG pins must be cut or desoldered from X, Y, Z, & E drivers or homing and filament runout will not work correctly.
 
 ## SKR Mini E3 V3.0
 
@@ -237,8 +250,11 @@
 | Z2 Motor                   | (ZBM)                                |
 | Extruder Motor             | (EM)                                 |
 
-> [!IMPORTANT]  
-> Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
+> [!IMPORTANT]
+> Prusa MK3/S/+: Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
+>
+> Prusa MK2.5S: Motherboard DIAG jumpers must be removed for X, Y, Z, & E or homing and filament runout will not work correctly.
+
 
 ## SKR Mini E3 V3.0.1
 
@@ -271,8 +287,10 @@
 | Z2 Motor                   | (ZBM)                                |
 | Extruder Motor             | (EM)                                 |
 
-> [!IMPORTANT]  
-> Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
+> [!IMPORTANT]
+> Prusa MK3/S/+: Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
+>
+> Prusa MK2.5S: Motherboard DIAG jumpers must be removed for X, Y, Z, & E or homing and filament runout will not work correctly.
 
 ## SKR Mini E3 V2.0
 
@@ -304,8 +322,11 @@
 | Z2 Motor              | (ZBM)                                |
 | Extruder Motor        | (EM)                                 |
 
-> [!IMPORTANT]  
-> Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
+> [!IMPORTANT]
+> Prusa MK3/S/+: Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
+>
+> Prusa MK2.5S: Motherboard DIAG jumpers must be removed for X, Y, Z, & E or homing and filament runout will not work correctly.
+
 
 # Makerbase / MKS
 
@@ -341,11 +362,14 @@
 | Z2 Motor                   | (E1)                         |
 | Extruder Motor             | (E0)                         |
 
-> [!NOTE]  
+> [!NOTE]
 > \* PINDA 5V source can be any available/unused 5V pin
 
-> [!IMPORTANT]  
-> Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+> [!IMPORTANT]
+> Prusa MK3/S/+: Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+>
+> Prusa MK2.5S: Motherboard DIAG jumpers must be removed for X, Y, Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+
 
 ## Eagle V1.0
 
@@ -379,11 +403,14 @@
 | Z2 Motor                   | (E1)                         |
 | Extruder Motor             | (E0)                         |
 
-> [!NOTE]  
+> [!NOTE]
 > \* PINDA 5V source can be any available/unused 5V pin
 
-> [!IMPORTANT]  
-> Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+> [!IMPORTANT]
+> Prusa MK3/S/+: Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+>
+> Prusa MK2.5S: Motherboard DIAG jumpers must be removed for X, Y, Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+
 
 ## SGEN_L V2.0
 
@@ -417,11 +444,13 @@
 | Z2 Motor                   | (E1)                           |
 | Extruder Motor             | (E0)                           |
 
-> [!NOTE]  
+> [!NOTE]
 > \* PINDA 5V source can be any available/unused 5V pin
 
-> [!IMPORTANT]  
-> Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+> [!IMPORTANT]
+> Prusa MK3/S/+: Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+>
+> Prusa MK2.5S: Motherboard DIAG jumpers must be removed for X, Y, Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
 
 ## Robin E3 (All Versions)
 
@@ -453,11 +482,13 @@
 | Z2 Motor              | (Z2)                          |
 | Extruder Motor        | (E)                           |
 
-> [!NOTE]  
+> [!NOTE]
 > \* SuperPINDA 5V source can be any available/unused 5V pin
 
-> [!IMPORTANT]  
-> Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
+> [!IMPORTANT]
+> Prusa MK3/S/+: Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
+>
+> Prusa MK2.5S: Motherboard DIAG jumpers must be removed for X, Y, Z, & E or homing and filament runout will not work correctly.
 
 ## Robin E3D (All Versions)
 
@@ -489,8 +520,10 @@
 | Z2 Motor              | (Z2)                          |
 | Extruder Motor        | (E)                           |
 
-> [!NOTE]  
+> [!NOTE]
 > \* SuperPINDA 5V source can be any available/unused 5V pin
 
-> [!IMPORTANT]  
-> Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
+> [!IMPORTANT]
+> Prusa MK3/S/+: Motherboard DIAG jumpers must be installed for X & Y and removed for Z & E or homing and filament runout will not work correctly.
+>
+> Prusa MK2.5S: Motherboard DIAG jumpers must be removed for X, Y, Z, & E or homing and filament runout will not work correctly.
