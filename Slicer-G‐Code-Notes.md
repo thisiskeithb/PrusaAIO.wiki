@@ -1,7 +1,7 @@
 # Changes to Start G-code
-The `W` in Průša's `G28 W ; home all without mesh bed level` default G-code does not exist in Marlin and [`G80 ; mesh bed leveling`](https://marlinfw.org/docs/gcode/G080.html) cancels the current motion mode, so no bed leveling will take place.
 
-Below are some example start G-code scripts from popular slicers to get you started.
+> [!IMPORTANT]
+> The `W` in Průša's `G28 W ; home all without mesh bed level` default G-code does not exist in Marlin and [`G80 ; mesh bed leveling`](https://marlinfw.org/docs/gcode/G080.html) cancels the current motion mode, so no bed leveling will take place, so you must update your start G-code. Below are some example start G-code scripts from popular slicers to get you started.
 
 # Table of Contents
 
