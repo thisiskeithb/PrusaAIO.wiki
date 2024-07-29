@@ -11,6 +11,7 @@
   * [SKR V3.0](#skr-v30)
   * [SKR V2.0 (All Versions)](#skr-v20-all-versions)
   * [SKR V1.4 (All Versions)](#skr-v14-all-versions)
+  * [SKR V1.3](#skr-v13)
   * [BTT002 V1.0](#btt002-v10)
   * [SKR Mini E3 V3.0](#skr-mini-e3-v30)
   * [SKR Mini E3 V3.0.1](#skr-mini-e3-v301)
@@ -182,6 +183,44 @@
 > Prusa MK3/S/+: Driver DIAG pins must be cut or desoldered from Z, Z2 (E1), & E0 drivers or homing and filament runout will not work correctly.
 >
 > Prusa MK2.5S: Driver DIAG pins must be cut or desoldered from X, Y, Z, Z2 (E1), & E0 drivers or homing and filament runout will not work correctly.
+
+## SKR V1.3
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/306eb9d3-62ad-46fc-acda-90a0248afdb1">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/cc14275d-5d38-4fbc-a9bb-e38d6175e53a">
+  <img alt="SKR V1.3 Pins Diagram" src="https://github.com/user-attachments/assets/cc14275d-5d38-4fbc-a9bb-e38d6175e53a" width="75%">
+</picture>
+
+<p align="center">Source: <a href="https://github.com/bigtreetech/BIGTREETECH-SKR-V1.3/blob/master/BTT%20SKR%20V1.3/hardware/SKR-V1.3-PIN.pdf">SKR V1.3 Pins Diagram</a>
+</p>
+
+|                       | Pin Number / Name              |
+|-----------------------|--------------------------------|
+| Hotend Heater         | `P2.7` (HE0)                   |
+| Bed Heater            | `P2.5` (BED)                   |
+| Hotend Thermistor     | `P0.24` (TH0)                  |
+| Bed Thermistor        | `P0.23` (TB)                   |
+| Hotend Cooling Fan    | `P2.4` (HE1)                   |
+| Part Cooling Fan      | `P2.3` (FAN)                   |
+| PINDA V2 / SuperPINDA | `P1.25` (Z-)                   |
+| PINDA V2 Thermistor   | `P0.25` (TH1)                  |
+| PINDA 5V              | (5V pin in Z+)*                |
+| BLTouch               | `P2.0` + `P1.25` (SERVOS + Z-) |
+| Filament Runout       | `P1.28` (X+)                   |
+| X Motor               | (X)                            |
+| Y Motor               | (Y)                            |
+| Z1 Motor              | (Z)                            |
+| Z2 Motor              | (E1)                           |
+| Extruder Motor        | (E0)                           |
+
+> [!NOTE]
+> \* PINDA 5V source can be any available/unused 5V pin
+
+> [!IMPORTANT]
+> Prusa MK3/S/+: Motherboard DIAG jumpers must be installed for X & Y and removed for Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
+>
+> Prusa MK2.5S: Motherboard DIAG jumpers must be removed for X, Y, Z, Z2 (E1), & E0 or homing and filament runout will not work correctly.
 
 ## BTT002 V1.0
 
