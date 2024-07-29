@@ -1,8 +1,8 @@
 > [!NOTE]
-> To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://www.printedsolid.com/products/skr-extend-cable-kit) which converts Prusa's wiring to JST connectors (not needed for BTT002).
+> To simplify wiring, I recommend picking up an [SKR Extension Cable Kit](https://www.aliexpress.us/item/3256805833734061.html) which converts Prusa's wiring to JST connectors (not needed for BTT002).
 
 > [!IMPORTANT]
-> Prusa MK2.5S users must swap to 12V hotend cooling fan (4010) since the stock fan is 5V. Stock parts cooling fan (5015) is 12V, so that should work without an issue.
+> Prusa MK2.5S users must swap to a 12V hotend cooling fan (4010) since the stock fan is 5V. Stock parts cooling fan (5015) is 12V, so that should work without an issue.
 
 # Table of Contents
 
