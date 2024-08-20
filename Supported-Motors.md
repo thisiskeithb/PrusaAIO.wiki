@@ -7,8 +7,9 @@
 - Bondtech 1.8° (included with Bondtech BMG Upgrade)
 - [LDO 1.8° Slim Power pancake - LDO-42STH25-1004AC](https://kb-3d.com/store/stepper-motors-servos/66-ldo-slim-power-extruder-stepper-pancake-motor-42sth25-1404mac-1644693835267.html)
 
-## 0.9° Stepper Motor
+## 0.9° Stepper Motors
 - [LDO 0.9° Slim Power Stepper - LDO-42STH25-1404MAC](https://www.printedsolid.com/products/ldo-nema-17-motor-pancake-ldo-42sth25-1404)
+- LDO 0.9° Slim Power Stepper - LDO-42STH23-1004AC
 
 ## Planetary Stepper Motor
 - [LDO Planetary Geared Stepper - LDO-42STH40-1204ACPG5](https://www.printedsolid.com/products/ldo-nema-17-geared-stepper-motor-ldo-42sth40-1204acpg5)
