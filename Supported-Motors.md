@@ -5,11 +5,12 @@
 - [LDO 1.8° Cooler - LDO-42STH40-1004ASR](https://www.printedsolid.com/products/ldo-nema-17-motor-cooler-ldo-42sth40-1004asr)
 - [LDO 1.8° Cool Power QLINK - LDO-42STH40-1004ASC](https://www.printedsolid.com/products/ldo-nema-17-motor-cool-power-qlink-ldo-42sth40-1004asc)
 - Bondtech 1.8° (included with Bondtech BMG Upgrade)
+- [LDO 1.8° Slim Power pancake - LDO-42STH25-1004AC](https://kb-3d.com/store/stepper-motors-servos/66-ldo-slim-power-extruder-stepper-pancake-motor-42sth25-1404mac-1644693835267.html)
 
-## 0.9° Stepper Motors
+## 0.9° Stepper Motor
 - [LDO 0.9° Slim Power Stepper - LDO-42STH25-1404MAC](https://www.printedsolid.com/products/ldo-nema-17-motor-pancake-ldo-42sth25-1404)
 
-## Planetary Stepper Motors
+## Planetary Stepper Motor
 - [LDO Planetary Geared Stepper - LDO-42STH40-1204ACPG5](https://www.printedsolid.com/products/ldo-nema-17-geared-stepper-motor-ldo-42sth40-1204acpg5)
 
 # X/Y Axis
