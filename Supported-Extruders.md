@@ -10,5 +10,7 @@
 
 | 3D Model | Designer |
 |-|-|
-| [Bondtech BMG Extruder w/ PINDA Mount](https://www.bondtech.se/product/prusa-i3-mk3s-extruder-upgrade/) | Bondtech |
+| [Bondtech BMG Extruder w/ PINDA Mount (V6 / Revo Six)](https://www.bondtech.se/product/prusa-i3-mk3s-extruder-upgrade/) | Bondtech |
+| [Bondtech BMG Extruder w/ PINDA Mount (Mosquito)](https://www.bondtech.se/product/prusa-i3-mk3s-mosquito-extruder-upgrade/) | Bondtech|
 | [Bondtech BMG Extruder w/ BLTouch Mount](https://www.printables.com/model/6623) | Vertigo235 |
+
