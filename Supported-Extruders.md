@@ -1,3 +1,6 @@
+> [!TIP]
+> See [Supported Hotends](https://github.com/thisiskeithb/PrusaAIO/wiki/Supported-Hotends) for hotend information.
+
 # Bear Extruder
 
 | 3D Model | Designer |
