@@ -14,3 +14,9 @@
 | [Bondtech BMG Extruder w/ PINDA Mount (Mosquito)](https://www.bondtech.se/product/prusa-i3-mk3s-mosquito-extruder-upgrade/) | Bondtech|
 | [Bondtech BMG Extruder BLTouch Mount](https://www.printables.com/model/6623) | Vertigo235 |
 
+# SFP Extruder
+| 3D Model | Designer |
+|-|-|
+| [SFP Extruder w/ PINDA Mount (Mosquito)](https://github.com/gerdj/RedBear/tree/master/SFP_Extruder) | Gerd Jentz |
+
+
