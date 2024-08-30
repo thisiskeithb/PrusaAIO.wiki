@@ -1,3 +1,6 @@
+> [!TIP]
+> See [Supported Extruders](https://github.com/thisiskeithb/PrusaAIO/wiki/Supported-Extruders) for extruder information.
+
 # E3D V6
 - Bear Extruder V1
 - Bondtech BMG Extruder
@@ -12,5 +15,3 @@
 # Slice Engineering Mosquito / Magnum
 - Bondtech BMG Extruder
 - SFP Extruder
-
-See [Supported Extruders](https://github.com/thisiskeithb/PrusaAIO/wiki/Supported-Extruders) for extruder information.
