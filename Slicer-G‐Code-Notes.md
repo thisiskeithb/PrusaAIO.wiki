@@ -21,7 +21,7 @@
   - [UBL](#ubl-3)
 
 # PrusaSlicer
-- Set your G-code flavor to "Marlin 2" under "Printer Settings" -> "General" -> "Firmware" -> "G-code flavor".
+- Set your G-code flavor to "Marlin 2" under "Printer Settings" ➡️ "General" ➡️ "Firmware" ➡️ "G-code flavor".
 - Use the "Custom G-code" section under "Filament Settings" to add the [Linear Advance](https://marlinfw.org/docs/features/lin_advance.html) (`M900 K0.0`) value since it can be saved on a per-filament basis.
 - Paste the start G-code block below in the "Custom G-code" section under "Printer Settings".
 
